@@ -158,8 +158,8 @@ and it feels like MORE donut. That sum isn't right."
 
 And one was left over. "You have it." "No, you!"
 Four kids, and one donut, and no one would chew.
-So they put it beside a cold cup, on a plate,
-for someone who'd said "Coffee". (That someone was late.)
+So it went up the stairs, on a plate, to the bed
+of their mom and their dad. "Is that glaze on your head?"
 
 ## 14. A scoop is a scoop
 
@@ -177,8 +177,8 @@ So she left them. It wasn't what she'd wished to do.
 
 Downstairs, by the tree, in the last of the light,
 four kids told the glaze-on-the-ceiling tale right
-from the start, and they laughed till they fell in a heap.
-(There is still glaze up there. It is there now, to keep.)
+from the start, to their parents, and laughed in a heap.
+(Dad looked up at the glaze. It is there now, to keep.)
 
 But Hudson, mid-laugh, with a smile on his face,
 looked over their heads, to a high, quiet place,

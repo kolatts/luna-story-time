@@ -33,7 +33,7 @@ not a bit any better than back at thing one.
 
 "How many?" he asked her. "How many till I'm
 on the GOOD side for certain? I'm all out of time."
-And Honeydip gently laid down her sharp lead.
+Then gently, so gently, and shaking her head,
 "It doesn't work that way," she finally said.
 
 "Then how DOES it work?" And the elf, who knew lots,
@@ -110,7 +110,7 @@ One grabbed me. One fetched me a ladle. One said,
 
 They went to a neighbor's. They shoveled. They sat.
 They grabbed, and they shouted. They glazed Shiny. That's that."
-She read the GOOD side. Then she read all the BAD.
+She went down the GOOD side. Then all down the BAD.
 They were just the same length. It was all that she had.
 
 ## 10. Rip
@@ -152,7 +152,7 @@ if you blinked. It's a minute. It's quick. Then you go.
 ## 13. Not for Hudson
 
 Then down! To the tree! There were boxes and bows!
-And Hudson read tags. "This is Sun's. And this goes
+And Hudson checked tags. "This is Sun's. And this goes
 to Glyden. And Petals, here's yours." He was quick.
 He was helpful. He smiled. It's a very old trick.
 
@@ -189,7 +189,7 @@ one to give to somebody. Love, Honeydip. (Me.)"
 The thirteenth went next door, on a plate, through the snow,
 to a house with two chairs. And he came back in tow,
 Mr. Bell, for his dinner. He brought his own chair.
-(They had chairs. No one said so. They set it right there.)
+(They had chairs. Dad said nothing, and set it right there.)
 
 And far in the north, with a notebook, brand-new,
 with no columns at all (Santa said that would do),

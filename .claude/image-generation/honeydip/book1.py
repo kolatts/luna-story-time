@@ -1,5 +1,11 @@
 """Book One of Honeydip's Christmas Mission. Text, vocab and image prompts in one place."""
-from common import ALL7, BOOK, DAY, EVE, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
+from common import ALL7, ANATOMY, BOOK, DAY, EVE, FAMILY, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
+
+# Tap-to-find hotspots, measured on the installed find pictures: x, y are the centre and w, h the size of an
+# ellipse, all in percent of the picture's width (x, w) and height (y, h). Re-measure if a find picture is redrawn.
+FIND_12 = [{'id': 'sparkle', 'name': 'Sparkle', 'x': 34, 'y': 67, 'w': 24, 'h': 15},
+           {'id': 'shiny', 'name': 'Shiny', 'x': 87, 'y': 27, 'w': 22, 'h': 36}]
+FIND_13 = [{'id': 'honeydip', 'name': 'Honeydip', 'x': 75, 'y': 18, 'w': 26, 'h': 18}]
 
 T = [
     # (title, text, textPosition, characters, vocab, imagePrompt, effect)
@@ -43,28 +49,28 @@ There was Sun, who is five, with one sock and one shoe.
 
 And last, holding on to the rail all the way,
 came Petals, who's four, nearly four, any day.
-Somewhere a grown-up said, "Coffee," and sighed.
+At the stove stood their dad, who said, "Coffee," and sighed.
 And there in the fruit bowl, two bright eyes went wide.
 """,
-     'top', KIDS + ['honeydip'],
+     'top', KIDS + ['dad', 'honeydip'],
      [('askew', 'a little bit crooked'), ('sighed', 'let out a long, tired breath')],
-     f"{HOME}. {DAY}. A wooden staircase comes down into the kitchen. Four sleepy children come down the stairs in a line: Hudson first, already at the bottom, yawning; then Glyden with his round glasses sitting crooked on his nose; then Sun wearing one sock and one shoe; and last, little Petals holding the stair rail with both hands. In the foreground on the kitchen table stands a steaming mug of coffee and a big wooden fruit bowl of bananas, tangerines and a green pear; peeking out between the fruit are just the pink hat, white pom-pom and two wide brown eyes of tiny Honeydip, mostly hidden. No fox or reindeer visible. {FOUR}.",
+     f"{HOME}. {DAY}. A wooden staircase comes down into the kitchen. Four sleepy children come down the stairs in a line: Hudson first, already at the bottom, yawning; then Glyden with his round glasses sitting crooked on his nose; then Sun wearing one sock and one shoe; and last, little Petals holding the stair rail with both hands. In the middle distance, at the kitchen stove, stands Dad, half asleep with his eyes barely open, holding an empty coffee mug in one hand and lifting a coffee pot with the other, facing the stove and noticing nothing behind him. In the foreground on the kitchen table sits a big wooden fruit bowl of bananas, oranges and a green pear; peeking out between the fruit are just the pink hat, white pom-pom and two wide brown eyes of tiny Honeydip, mostly hidden. No fox or reindeer visible. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly one adult, Dad (bald, dark beard, rust-orange hoodie). No Mom, no other people. {ANATOMY}.",
      None),
 
     ("In the fruit bowl",
-     """Between a banana and two tangerines
-sat the pinkest small person that anyone's seen:
+     """Two oranges sat in the bowl, and between
+stood the pinkest small person that anyone's seen:
 pink hat and pink dress and pink boots with a curl,
 white gloves with pink swirls, and a wave and a twirl.
 
-"Good morning!" she said. And a spoon hit the floor.
+"Good morning!" she said. And Dad's spoon hit the floor.
 Sun's mouth fell wide open. Then Glyden's. Then more.
 "She TALKS," whispered Hudson. "She's real," Petals said,
 as if she had known it all night in her bed.
 """,
      'bottom', ['honeydip'] + KIDS,
      [('twirl', 'a quick spin all the way around'), ('swirls', 'curly, twisty shapes')],
-     f"{HOME}, at the kitchen table. {DAY}. Close view of a big wooden fruit bowl on the table: tiny Honeydip stands up in the bowl between a banana and two tangerines, waving one white swirly-gloved hand and smiling brightly, mid-twirl. Around the table the four children stare at her in astonishment, mouths open: Sun and Glyden gaping, Hudson whispering behind his hand, and little Petals, chin just above the table edge, smiling calmly as if she always knew. All of the children's hands are flat on the near edge of the table or at their own cheeks, far from the bowl, with clear empty space all around the elf. A dropped spoon lies on the floor. {TINY}. {NOTOUCH}. No fox or reindeer visible. {FOUR}.",
+     f"{HOME}, at the kitchen table. {DAY}. Close view of a big wooden fruit bowl on the table: tiny Honeydip stands up in the bowl between a banana and two oranges, waving one white swirly-gloved hand and smiling brightly, mid-twirl. Around the table the four children stare at her in astonishment, mouths open: Sun and Glyden gaping, Hudson whispering behind his hand, and little Petals, chin just above the table edge, smiling calmly as if she always knew. All of the children's hands are flat on the near edge of the table or at their own cheeks, far from the bowl, with clear empty space all around the elf. A dropped spoon lies on the floor. {TINY}. {NOTOUCH}. No fox or reindeer visible. {FOUR}.",
      'starlight'),
 
     ("Two jobs",
@@ -139,13 +145,13 @@ and Sun crawled in under the couch, out of sight.
 They bumped in the hallway. They stepped on a shoe.
 
 They looked in the oven, the boots and the bread.
-They looked in the bathtub and under each bed.
+They looked under Mom. "I'm not hiding," she said.
 Three boys, in three rooms, in a terrible rush,
 found one sock, and a button, and somebody's brush.
 """,
-     'top', ['hudson', 'glyden', 'sun'],
+     'top', ['hudson', 'glyden', 'sun', 'mom'],
      [('hallway', 'the long part of a house with doors to the rooms'), ('bumped', 'knocked into something by accident')],
-     f"{HOME}, the living room and hallway. {DAY}. A funny, busy scene of three brothers searching in a rush, each one alone and facing a different way: Hudson striding off to the left, pulling a sofa cushion up to look under it; Glyden dashing to the right, holding up a single sock he has found, glasses sliding down his nose; and Sun's legs and bottom sticking out from under the couch as he crawls beneath it. Boots and shoes are tipped over on the floor. Nobody is looking at anybody else. No elf, no fox, no reindeer and no Petals in this picture. Exactly three boys: Hudson, Glyden and Sun, each exactly once. No other people.",
+     f"{HOME}, the living room. {DAY}. A funny, busy scene of three brothers searching in a rush, each one facing a different way. In the middle of the rug sits Mom, cross-legged, calmly wrapping a present in lavender paper, a roll of tape around her wrist like a bracelet; without looking up she lifts one elbow out of the way and points a thumb over her shoulder toward the hallway, amused and unbothered. Sun crawls on his hands and knees beside her, peering under her lifted arm and under the wrapping paper. Behind them Hudson pulls a sofa cushion up to look under it, and Glyden dashes to the right holding up a single sock he has found, his glasses sliding down his nose. Boots and shoes are tipped over on the floor. No elf, no fox, no reindeer, no Petals and no Dad in this picture. Exactly three boys, Hudson, Glyden and Sun, each exactly once, and exactly one adult, Mom. No other people. {ANATOMY}.",
      None),
 
     ("Wait for me",
@@ -218,8 +224,8 @@ of two boys, and a third, and a girl, which makes four.
 (Nobody touched her. She stood on a chair,
 well back from the hugging, and fixed up her hair.)
 
-Then out came her notebook. She licked her sharp lead.
-There were two tidy columns, with words at the head.
+Then out came her notebook. She opened it wide.
+Two columns. One pencil. One elf, full of pride.
 Under GOOD she wrote one tidy line, straight and true.
 Under BAD there was nothing. That column was new.
 """,
@@ -246,17 +252,17 @@ They had both seen a few Decembers before.
 
     ("Ready or not",
      """So the house went to sleep, with its four in a row,
-and the tree lights still on, and the hush of the snow.
-And up on the sill, in her gloves with their swirl,
-sat an elf who quite liked these three boys and one girl.
+and two in the doorway, and hush, and the snow.
+"Good night, ma'am. And sir," said the elf from the sill.
+"I've got them from here." And she had. And she will.
 
 There were twenty-three hiding spots still left to find.
 (She had twenty-two picked. She was slightly behind.)
 And tomorrow they'd count, and they'd shout, as you ought:
 """,
-     'top', KIDS + ['honeydip'],
+     'top', KIDS + ['mom', 'dad', 'honeydip'],
      [('hush', 'a soft, gentle quiet'), ('hiding', 'tucking yourself where nobody can see you')],
-     f"{HOME}, the children's bedroom at night, soft moonlight and one small night-light, snow at the window. Four beds in a row with the four children fast asleep under quilts, biggest to smallest: Hudson, Glyden (his round glasses folded on the bedside table), Sun, and little Petals. The children wear cozy pajamas in their own colors: Hudson forest green, Glyden blue, Sun sunny yellow, Petals lavender. Glyden sleeps WITHOUT his glasses on; his one pair of glasses is on the table. Each child has exactly two hands. No fox and no reindeer anywhere in this picture. On the windowsill above them, tiny Honeydip sits with her chin in her swirly-gloved hands, watching over them with a soft, fond smile. {TINY}. {FOUR}.",
+     f"{HOME}, the children's bedroom at night, soft moonlight and one small night-light, snow at the window. Four beds in a row with the four children fast asleep under quilts, biggest to smallest: Hudson, Glyden (his round glasses folded on the bedside table), Sun, and little Petals. The children wear cozy pajamas in their own colors: Hudson forest green, Glyden blue, Sun sunny yellow, Petals lavender. Glyden sleeps WITHOUT his glasses on; his one pair of glasses is on the table. At the right edge of the picture the bedroom door stands open, with warm golden hallway light behind it, and in the doorway stand Mom and Dad side by side, seen from the knees up, looking in at the sleeping children with tired, fond smiles; Mom's hand rests on the light switch, and Dad holds a mug. On the windowsill above the beds, tiny Honeydip sits up straight and gives the two parents a small, friendly, professional salute with one swirly-gloved hand. No fox and no reindeer anywhere in this picture. {TINY}. {FAMILY}.",
      'starlight'),
 ]
 
@@ -274,9 +280,45 @@ BOOK1 = {
             "every child's knee, like a milk carton standing on the floor; Shiny is the same height as Honeydip; "
             "Sparkle is smaller than both, smaller than a child's shoe. The children tower over them."),
     },
+    # Tap-to-find pages: the reader sees the hidden picture first and must tap each hider before the page turns;
+    # the spread's normal art is the reveal.
+    'find': {
+        12: {'prompt': 'Sparkle and Shiny are hiding. Can you tap them both?',
+             'done': 'You found them! Just like Glyden and Sun.',
+             'targets': FIND_12,
+             'edit_prompt': (
+                 "Edit this storybook illustration. Keep the painting style, the two-halves layout, both rooms, the "
+                 "window, the kitchen table, the Christmas tree and both boys' faces, hair and clothes the same, and "
+                 "change only these things. LEFT HALF: the glass flour jar's metal lid is now CLOSED, sitting flat on "
+                 "top of the jar. The white baby fox is hidden down inside the flour: all that shows of her, pressed "
+                 "against the inside of the glass among the white flour, are the two pointed tips of her white ears "
+                 "with silver sparkles and one ice-blue eye peeking out; a little silver glitter is dusted on the lid. "
+                 "The boy with glasses is NOT pointing at the jar and has not noticed her: he has turned to look the "
+                 "other way, away from the jar, toward the window, shading his eyes with one hand, searching. RIGHT "
+                 "HALF: the little reindeer still hangs on the tree among the wooden reindeer ornaments, but now he "
+                 "holds perfectly still with his eyes squeezed shut and his legs dangling stiffly, pretending to be "
+                 "an ornament. The boy in the yellow sweater is NOT pointing at him and has not noticed him: he has "
+                 "turned away from the tree and crouches to look under the armchair, cupping one hand to his ear. "
+                 "Each boy has exactly two arms and two hands. No other characters.")},
+        13: {'prompt': 'Where is Honeydip hiding? Tap her!',
+             'done': 'Found by FOUR. And by you!',
+             'targets': FIND_13,
+             'edit_prompt': (
+                 "Edit this storybook illustration. Keep the painting style, the kitchen, the tall wooden cupboard, "
+                 "the window, the Christmas tree and all four children's faces, hair and clothes the same, and change "
+                 "only these things. The blue teapot on top of the cupboard now has its blue lid ON, and the elf is "
+                 "hidden inside it: all that shows of her is her fluffy white pom-pom and the pink tip of her hat "
+                 "poking out from under the tilted lid. No elf's face, arms or body is visible. The boy with glasses "
+                 "standing on the chair is NOT reaching for the teapot and is not holding a lid: he looks down and "
+                 "the other way, peering into the kitchen sink with both hands on the back of the chair. The little "
+                 "girl riding on the big boy's shoulders is NOT pointing: she holds on to his hair with both hands "
+                 "and looks out of the window; the big boy looks at the floor. The small boy in the yellow sweater "
+                 "is bending down to look inside a low kitchen drawer, arms down. Nobody is looking at the teapot. "
+                 "Each child has exactly two arms and two hands. Exactly four children, no other people.")},
+    },
     'cover_chars': ['honeydip', 'shiny', 'sparkle'] + KIDS,
     'cover_prompt': (
-        f"{HOME}. {DAY}. Generous open space across the upper third of the picture (a plain cream wall and the top of a softly glowing Christmas tree). In the lower middle, on a kitchen table, a big wooden fruit bowl with tiny Honeydip standing in it between a banana and two tangerines, waving one white swirly-gloved hand, with Shiny the little reindeer and Sparkle the white baby fox standing on the table on either side of the bowl. Behind the table the four children lean in with delighted faces, hands kept behind their backs. {TINY}. {NOTOUCH}. {FOUR}."),
+        f"{HOME}. {DAY}. Generous open space across the upper third of the picture (a plain cream wall and the top of a softly glowing Christmas tree). In the lower middle, on a kitchen table, a big wooden fruit bowl with tiny Honeydip standing in it between a banana and two oranges, waving one white swirly-gloved hand, with Shiny the little reindeer and Sparkle the white baby fox standing on the table on either side of the bowl. Behind the table the four children lean in with delighted faces, hands kept behind their backs. {TINY}. {NOTOUCH}. {FOUR}."),
     'cover_effect': 'starlight',
     'questions': [
         "The first hunt went badly when every kid looked alone. What is something you do better with somebody else?",

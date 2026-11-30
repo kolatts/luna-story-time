@@ -2,6 +2,8 @@
  * Read-aloud via the Web Speech API with word-level highlighting,
  * tap-a-word pronunciation, sparkle-word definitions, and auto page-turns:
  * pressing Play starts a read-through that counts down and turns each page.
+ * A spread with a "find" block is a tap-to-find page: the reader must tap the
+ * hidden characters in the picture before the story moves on.
  */
 (function () {
   "use strict";
@@ -25,6 +27,7 @@
   var renderCount = 0;   // used to skip the initial-load focus steal
   var furthest = -1;     // furthest page reached this visit (for drop-off tracking)
   var finished = false;
+  var find = null;       // live state of the tap-to-find page on screen, or null
 
   function track(name, props) { if (window.lunaTrack) window.lunaTrack(name, props); }
 
@@ -287,8 +290,13 @@
   /* Say one word with the Ana voice via the word sprite; browser voice fallback. */
   function sayWord(word) {
     if (speaking || readingThrough) stopReadingThrough(); // exploring the page ends the read-through
+    if (!playSprite(word)) speakWord(word);
+  }
+
+  /* Play one word from the Ana word sprite. Returns false when the word isn't in it. */
+  function playSprite(word) {
     var seg = wordSprite && wordSprite[word];
-    if (!seg) { speakWord(word); return; }
+    if (!seg) return false;
     if (!spriteAudio) {
       spriteAudio = new Audio(bookAsset("narration/words.mp3"));
       spriteAudio.preload = "auto";
@@ -297,11 +305,12 @@
     var start = function () {
       spriteAudio.currentTime = seg[0] / 1000;
       var p = spriteAudio.play();
-      if (p && p.catch) p.catch(function () { speakWord(word); });
+      if (p && p.catch) p.catch(function () { /* no audio: the picture still answers */ });
       segTimer = setTimeout(function () { spriteAudio.pause(); segTimer = null; }, seg[1] + 120);
     };
     if (spriteAudio.readyState >= 1) start();
     else spriteAudio.addEventListener("loadedmetadata", start, { once: true });
+    return true;
   }
 
   /* Say a sparkle word plus its definition with the Ana voice; fallback to browser voice. */
@@ -390,10 +399,182 @@
     return wrap;
   }
 
+  /* ---------- Tap-to-find pages ----------
+     book.json: spread.find = { image, prompt, done, targets: [{ id, name, x, y, w, h }] }
+     x/y are the centre and w/h the size of an ellipse, in percent of the picture.
+     The page opens on find.image (everyone still hidden). The story is read as
+     usual, since the words are the clues, but every way forward (Next, arrow
+     key, swipe, the auto-turn) waits until each hider has been tapped; then the
+     spread's own picture fades in as the reveal. The page moons stay free, so a
+     grown-up can always skip ahead. Three misses, or a wait after the reading
+     ends, light up a hint. */
+  var chimeCtx = null;
+  function chime(big) {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!chimeCtx) chimeCtx = new AC();
+      if (chimeCtx.state === "suspended") chimeCtx.resume();
+      (big ? [784, 988, 1175, 1568] : [988, 1319]).forEach(function (hz, i) {
+        var osc = chimeCtx.createOscillator(), gain = chimeCtx.createGain();
+        var t = chimeCtx.currentTime + i * 0.11;
+        osc.type = "sine";
+        osc.frequency.value = hz;
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.16, t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
+        osc.connect(gain);
+        gain.connect(chimeCtx.destination);
+        osc.start(t);
+        osc.stop(t + 0.5);
+      });
+    } catch (e) { /* sound is a bonus */ }
+  }
+
+  function clearFind() {
+    if (find && find.hintTimer) clearTimeout(find.hintTimer);
+    find = null;
+    nextBtn.classList.remove("locked", "unlocked");
+  }
+
+  function findLocked() { return !!(find && !find.done); }
+
+  function setupFind(page, frame) {
+    var cfg = page.find;
+    find = { page: page, frame: frame, spots: [], left: cfg.targets.length, misses: 0, done: false, narrated: false, hintTimer: null };
+    frame.classList.remove("kenburns"); // the picture must hold still under the hotspots
+    frame.classList.add("find-art");
+
+    var banner = document.createElement("p");
+    banner.className = "find-banner";
+    banner.setAttribute("role", "status");
+    banner.textContent = "🔎 " + cfg.prompt;
+    frame.appendChild(banner);
+    find.banner = banner;
+
+    cfg.targets.forEach(function (t) {
+      var el = document.createElement("button");
+      el.type = "button";
+      el.className = "find-spot";
+      el.style.left = t.x + "%";
+      el.style.top = t.y + "%";
+      el.style.width = t.w + "%";
+      el.style.height = t.h + "%";
+      el.setAttribute("aria-label", "A hiding place. Tap to see who is here.");
+      var spot = { target: t, el: el, found: false };
+      el.addEventListener("click", function (e) { e.stopPropagation(); foundSpot(spot); });
+      frame.appendChild(el);
+      find.spots.push(spot);
+    });
+    frame.addEventListener("click", missedTap);
+
+    // If the hidden picture can't load there is nothing to tap: never trap the reader.
+    var img = frame.querySelector("img");
+    if (img) img.addEventListener("error", function () { if (find && find.frame === frame) { find.done = true; nextBtn.classList.remove("locked"); } });
+
+    var pre = new Image();
+    pre.src = base + page.image;
+    scheduleHint(45000); // nobody pressed Play: still don't leave a small reader stuck
+  }
+
+  function scheduleHint(ms) {
+    if (!find || find.done) return;
+    if (find.hintTimer) clearTimeout(find.hintTimer);
+    var mine = find;
+    find.hintTimer = setTimeout(function () { if (find === mine) showHint(); }, ms);
+  }
+
+  function showHint() {
+    if (!find || find.done) return;
+    for (var i = 0; i < find.spots.length; i++) {
+      if (!find.spots[i].found) { find.spots[i].el.classList.add("hint"); return; }
+    }
+  }
+
+  function missedTap(e) {
+    if (!find || find.done || (e.target.classList && e.target.classList.contains("find-spot"))) return;
+    var r = find.frame.getBoundingClientRect();
+    var puff = document.createElement("span");
+    puff.className = "find-miss";
+    puff.style.left = ((e.clientX - r.left) / r.width * 100) + "%";
+    puff.style.top = ((e.clientY - r.top) / r.height * 100) + "%";
+    find.frame.appendChild(puff);
+    setTimeout(function () { puff.remove(); }, 600);
+    countMiss();
+  }
+
+  function countMiss() {
+    find.misses++;
+    if (find.misses >= 3) showHint();
+  }
+
+  /* Next / arrow / swipe on a page whose hiders are still hidden. */
+  function nudgeFind() {
+    var b = find.banner;
+    b.classList.remove("nudge");
+    void b.offsetWidth; // restart the wiggle
+    b.classList.add("nudge");
+    countMiss();
+  }
+
+  function foundSpot(spot) {
+    if (!find || spot.found) return;
+    spot.found = true;
+    find.left--;
+    spot.el.classList.remove("hint");
+    spot.el.classList.add("found");
+    spot.el.disabled = true;
+    spot.el.setAttribute("aria-label", "You found " + spot.target.name + "!");
+    var tag = document.createElement("span");
+    tag.className = "find-name";
+    tag.textContent = "✨ " + spot.target.name + "!";
+    spot.el.appendChild(tag);
+    chime(find.left === 0);
+    // Say the name in the narrator's voice, unless she is mid-sentence.
+    if (!speaking) setTimeout(function () { if (!speaking) playSprite(spot.target.name.toLowerCase()); }, 380);
+    track("story_find", { book: slug, spread: find.page.number, who: spot.target.id, misses: find.misses, left: find.left });
+    if (find.left > 0) {
+      find.banner.textContent = "🔎 You found " + spot.target.name + "! " + find.left + " more to find.";
+      scheduleHint(30000);
+    } else {
+      finishFind();
+    }
+  }
+
+  function finishFind() {
+    var mine = find;
+    var page = find.page;
+    find.done = true;
+    if (find.hintTimer) clearTimeout(find.hintTimer);
+    find.banner.textContent = "🎉 " + page.find.done;
+    find.banner.classList.add("won");
+    nextBtn.classList.remove("locked");
+    nextBtn.classList.add("unlocked");
+    // Let the gold rings land, then fade the hidden picture into the spread's own art.
+    setTimeout(function () {
+      if (find !== mine) return;
+      var reveal = document.createElement("img");
+      reveal.className = "find-reveal";
+      reveal.alt = page.alt;
+      reveal.src = base + page.image;
+      mine.frame.insertBefore(reveal, mine.frame.querySelector(".find-banner"));
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          reveal.classList.add("show");
+          mine.frame.classList.add("revealed");
+        });
+      });
+      addSceneEffect(mine.frame, page.effect || "starlight");
+    }, 1100);
+    // A read-through that was waiting on the reader carries on from here.
+    if (readingThrough && find.narrated && !speaking && current < pages.length - 1) startCountdown();
+  }
+
   function renderPage(idx, dir) {
     renderCount++;
     cancelCountdown();
     stopSpeaking();
+    clearFind();
     current = idx;
     host.innerHTML = "";
     var page = pages[idx];
@@ -407,7 +588,13 @@
     if (page.kind === "finale") {
       renderFinale(spreadEl);
     } else {
-      spreadEl.appendChild(makeArt(page.image, page.alt, page.emoji, page.effect));
+      if (page.find) {
+        var findArt = makeArt(page.find.image, "Illustration: " + page.title + ". Somebody is hiding.", page.emoji, null);
+        spreadEl.appendChild(findArt);
+        setupFind(page, findArt);
+      } else {
+        spreadEl.appendChild(makeArt(page.image, page.alt, page.emoji, page.effect));
+      }
 
       var panel = document.createElement("div");
       panel.className = "text-panel";
@@ -464,7 +651,7 @@
     var nextPage = pages[idx + 1];
     if (nextPage && nextPage.image) {
       var pre = new Image();
-      pre.src = base + nextPage.image;
+      pre.src = base + (nextPage.find ? nextPage.find.image : nextPage.image);
     }
 
     // Move focus to the new spread's heading so it doesn't silently drop to
@@ -555,6 +742,8 @@
   function updateChrome() {
     prevBtn.disabled = current === 0;
     nextBtn.disabled = current === pages.length - 1;
+    nextBtn.classList.toggle("locked", findLocked());
+    nextBtn.setAttribute("aria-label", findLocked() ? "Next page. Find who is hiding in the picture first." : "Next page");
     var moons = moonsNav.querySelectorAll("button");
     for (var i = 0; i < moons.length; i++) {
       var isCurrent = i === current;
@@ -573,6 +762,7 @@
   function go(dir) {
     var next = current + dir;
     if (next < 0 || next >= pages.length) return;
+    if (dir === 1 && findLocked()) { nudgeFind(); return; } // the hiders come first; the moons can still skip
     renderPage(next, dir);
   }
 
@@ -589,6 +779,12 @@
     var token = readToken;
     var onDone = function () {
       if (token !== readToken) return; // stopped or turned while finishing
+      if (findLocked()) {
+        // The words were the clues; now the page waits for the reader (finishFind turns it).
+        find.narrated = true;
+        scheduleHint(12000);
+        return;
+      }
       if (readingThrough && current < pages.length - 1) startCountdown();
       else readingThrough = false;
     };
@@ -817,6 +1013,7 @@
           theEnd: s.theEnd,
           image: s.image,
           effect: s.effect,
+          find: s.find && s.find.targets && s.find.targets.length ? s.find : null,
           alt: "Illustration: " + s.title,
           emoji: "✨",
           textPosition: s.textPosition === "top" ? "top" : "bottom",

@@ -59,11 +59,21 @@
       "id": "santa",
       "name": "Santa",
       "sheet": "Santa: a big, warm, jolly grandfatherly man with rosy cheeks, twinkling kind eyes, a huge fluffy white beard, small round gold-rimmed glasses low on his nose, bare hands with no gloves, a red suit with white fur trim, a wide black belt and black boots. Gentle and laughing, never stern."
+    },
+    {
+      "id": "mom",
+      "name": "Mom",
+      "sheet": "Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair piled up in a loose messy bun with a pencil stuck through it and loose curls around her face, round dark-rimmed glasses, dark brown eyes, a teal chunky cable-knit sweater, dark leggings and cream fluffy slippers, often with a roll of wrapping tape around one wrist like a bracelet. Warm, quick and a little tired. An adult, clearly taller than Hudson."
+    },
+    {
+      "id": "dad",
+      "name": "Dad",
+      "sheet": "Dad: the children's father, late thirties, warm brown skin, a shaved bald head, a short neat dark beard, thick dark eyebrows, dark brown eyes, a wide friendly gap-toothed grin, no glasses, a rust-orange hoodie, blue jeans and brown slippers, often holding a mug of coffee. Big, gentle and a little tired. An adult, the tallest person in the house."
     }
   ],
   "cover": {
     "image": "images/cover.webp",
-    "imagePrompt": "Inside Santa's great hall at the North Pole: warm timber beams, glowing lanterns, garlands, shelves of toys, a big cozy red armchair, snow at tall frosted windows. Generous open space across the upper third of the picture (warm timber beams hung with garlands and glowing lanterns). In the lower middle, tiny Honeydip stands on a wooden footstool, proudly holding her small pink notebook up high over her head with both hands, with a brave, happy grin. Beside her stand Shiny the little reindeer and Sparkle the white baby fox. Behind her, large and warm, Santa leans forward in his big red armchair, smiling down at her with twinkling eyes. No children, no other elves.",
+    "imagePrompt": "Inside Santa's great hall at the North Pole: warm timber beams, glowing lanterns, garlands, shelves of toys, a big cozy red armchair, snow at tall frosted windows. Generous open space across the upper third of the picture (warm timber beams hung with garlands and glowing lanterns). In the lower middle, tiny Honeydip stands on a wooden footstool, proudly holding her small closed pink notebook up high in ONE raised hand, like a trophy, her other hand resting on her hip, with a brave, happy grin; both of her arms are clearly visible from shoulder to glove, each joined to its own shoulder, and she has exactly two arms and two gloved hands. Beside her stand Shiny the little reindeer and Sparkle the white baby fox. Behind her, large and warm, Santa leans forward in his big red armchair, smiling down at her with twinkling eyes. No children, no other elves.",
     "effect": "starlight"
   },
   "spreads": [
@@ -75,6 +85,8 @@
       "textPosition": "bottom",
       "characters": [
         "hudson",
+        "mom",
+        "dad",
         "honeydip"
       ],
       "vocab": [
@@ -87,7 +99,7 @@
           "definition": "a brush on a long stick for sweeping the floor"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the kitchen very early, soft blue dawn light at the window and one warm lamp. Hudson, in forest-green pajamas and slippers, sweeps the floor furiously with a big broom in one hand while holding up a soapy clean plate in the other, calling out proudly, eager and frantic. A tall wobbly tower of freshly washed dishes stands on the counter, soap bubbles floating. On the counter tiny Honeydip, just woken, sits up in a teacup bed with a tiny blanket, rubbing one eye, baffled. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Exactly Hudson and Honeydip, no other characters."
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the parents' bedroom very early, soft blue dawn light at the window and one warm lamp. A funny scene: Mom and Dad lie flat on their backs in their big bed, tucked in tightly right up to their chins under a perfectly smooth, perfectly made quilt, only their heads showing on the pillows, both wide awake and baffled, sliding their eyes sideways toward each other; Mom's round glasses are on, Dad's bald head and dark beard show above the quilt. Standing beside the bed, Hudson, in forest-green pajamas and slippers, proudly smooths the last wrinkle out of the quilt with one hand and holds a broom upright in the other, calling out a number, eager and frantic. On the bedside table tiny Honeydip, just woken, sits up in a teacup bed with a tiny blanket, rubbing one eye, baffled. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Exactly one child, Hudson, exactly two adults, Mom and Dad, and Honeydip. No other people. Natural, correct anatomy: every person has exactly two arms and two hands, each arm clearly joined to its own shoulder, five fingers on each hand, no floating or extra hands."
     },
     {
       "number": 2,
@@ -115,7 +127,7 @@
     {
       "number": 3,
       "title": "It doesn't work that way",
-      "text": "\"How many?\" he asked her. \"How many till I'm\non the GOOD side for certain? I'm all out of time.\"\nAnd Honeydip gently laid down her sharp lead.\n\"It doesn't work that way,\" she finally said.\n\n\"Then how DOES it work?\" And the elf, who knew lots,\nwho knew twenty-four excellent elf hiding spots,\nfound she didn't know that. Santa's columns were two.\nAnd both hers were full. And she hadn't a clue.",
+      "text": "\"How many?\" he asked her. \"How many till I'm\non the GOOD side for certain? I'm all out of time.\"\nThen gently, so gently, and shaking her head,\n\"It doesn't work that way,\" she finally said.\n\n\"Then how DOES it work?\" And the elf, who knew lots,\nwho knew twenty-four excellent elf hiding spots,\nfound she didn't know that. Santa's columns were two.\nAnd both hers were full. And she hadn't a clue.",
       "image": "images/03.webp",
       "textPosition": "bottom",
       "characters": [
@@ -194,6 +206,8 @@
         "glyden",
         "sun",
         "petals",
+        "mom",
+        "dad",
         "honeydip",
         "sparkle",
         "shiny"
@@ -208,7 +222,7 @@
           "definition": "the part of a shirt that covers your arm"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, at a big living-room window. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals holds Hudson by the sleeve of his hoodie, having pulled him to the front, and blows a kiss with her free hand; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people. IMPORTANT: Hudson and Petals stand side by side at the FRONT of the group, the two children nearest the window and the elf. Petals's hand visibly grips the sleeve of Hudson's green hoodie at his wrist. Glyden and Sun stand just behind them. Honeydip has her small pink notebook tucked under her arm.",
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, at a big living-room window. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals holds Hudson by the sleeve of his hoodie, having pulled him to the front, and blows a kiss with her free hand; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson and Petals stand side by side at the FRONT of the group, the two children nearest the window and the elf. Petals's hand visibly grips the sleeve of Hudson's green hoodie at his wrist. Glyden and Sun stand just behind them. Honeydip has her small pink notebook tucked under her arm.",
       "effect": "starlight"
     },
     {
@@ -260,7 +274,7 @@
     {
       "number": 9,
       "title": "Both sides",
-      "text": "She opened her book. And she started to read.\n\"They shared every donut. They fought. They agreed.\nOne grabbed me. One fetched me a ladle. One said,\n'It was me.' One saved seats. One gave hers up instead.\n\nThey went to a neighbor's. They shoveled. They sat.\nThey grabbed, and they shouted. They glazed Shiny. That's that.\"\nShe read the GOOD side. Then she read all the BAD.\nThey were just the same length. It was all that she had.",
+      "text": "She opened her book. And she started to read.\n\"They shared every donut. They fought. They agreed.\nOne grabbed me. One fetched me a ladle. One said,\n'It was me.' One saved seats. One gave hers up instead.\n\nThey went to a neighbor's. They shoveled. They sat.\nThey grabbed, and they shouted. They glazed Shiny. That's that.\"\nShe went down the GOOD side. Then all down the BAD.\nThey were just the same length. It was all that she had.",
       "image": "images/09.webp",
       "textPosition": "bottom",
       "characters": [
@@ -340,7 +354,9 @@
         "hudson",
         "glyden",
         "sun",
-        "petals"
+        "petals",
+        "mom",
+        "dad"
       ],
       "vocab": [
         {
@@ -352,13 +368,13 @@
           "definition": "squeezed in close together"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of Christmas tree lights coming up from downstairs. The four children sit squished together in one sleepy, happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. No presents visible yet. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people.",
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of Christmas tree lights coming up from downstairs. In the foreground the four children sit squished together in one sleepy, happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. In the background, down the short upstairs hallway behind them, a bedroom door stands open and Mom and Dad stand in the doorway, small and quiet, watching the four children without a word: Mom has one hand pressed to her chest, and Dad holds a mug; they stay where they are. No presents visible yet. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson sits at the LEFT end of the row and both of his hands rest on the quilt on his own knees. Nobody's arm reaches behind or around the group: every visible hand is close to its owner's own body, and no hand rests on another child's shoulder. Each child has exactly two arms and two hands. Hudson wears matching forest-green pajamas printed with small gold stars, top and bottoms (not plaid, not a hoodie), the same pajamas as on the next page.",
       "effect": "starlight"
     },
     {
       "number": 13,
       "title": "Not for Hudson",
-      "text": "Then down! To the tree! There were boxes and bows!\nAnd Hudson read tags. \"This is Sun's. And this goes\nto Glyden. And Petals, here's yours.\" He was quick.\nHe was helpful. He smiled. It's a very old trick.\n\nHe handed out seven. He handed out ten.\nHe straightened the pile, and then straightened again.\nHe was sure there'd be nothing. He knew what he knew.\nHe'd not checked round the tree. But guess who did. Guess who.",
+      "text": "Then down! To the tree! There were boxes and bows!\nAnd Hudson checked tags. \"This is Sun's. And this goes\nto Glyden. And Petals, here's yours.\" He was quick.\nHe was helpful. He smiled. It's a very old trick.\n\nHe handed out seven. He handed out ten.\nHe straightened the pile, and then straightened again.\nHe was sure there'd be nothing. He knew what he knew.\nHe'd not checked round the tree. But guess who did. Guess who.",
       "image": "images/13.webp",
       "textPosition": "bottom",
       "characters": [
@@ -377,7 +393,10 @@
           "definition": "a clever way of doing something"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the living room on Christmas morning, golden light, the Christmas tree with wrapped presents beneath it. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. Hudson kneels by the tree busily handing a wrapped present to Sun with one hand and another to Glyden with the other, wearing a brave, too-bright smile and not looking at the tree. Sun and Glyden hug their presents happily. Behind the tree, little Petals crawls on hands and knees, only her back half and feet showing, reaching toward one very long, large parcel wrapped in green paper with a red ribbon that is hidden behind the tree. The gift tags are plain, with no writing. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people."
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the living room on Christmas morning, golden light, the Christmas tree with wrapped presents beneath it. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. Hudson kneels by the tree busily handing a wrapped present to Sun with one hand and another to Glyden with the other, wearing a brave, too-bright smile and not looking at the tree. Sun and Glyden hug their presents happily. Behind the tree, little Petals crawls on hands and knees, only her back half and feet showing, reaching toward one very long, large parcel wrapped in green paper with a red ribbon that is hidden behind the tree. The gift tags are plain, with no writing. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people.",
+      "pronunciations": {
+        "bows": "boʊz"
+      }
     },
     {
       "number": 14,
@@ -431,7 +450,7 @@
     {
       "number": 16,
       "title": "The thirteenth donut",
-      "text": "The thirteenth went next door, on a plate, through the snow,\nto a house with two chairs. And he came back in tow,\nMr. Bell, for his dinner. He brought his own chair.\n(They had chairs. No one said so. They set it right there.)\n\nAnd far in the north, with a notebook, brand-new,\nwith no columns at all (Santa said that would do),\nsat an elf, drawing four little faces. And when\nshe was done, she wrote, \"Last of November. Again.\"",
+      "text": "The thirteenth went next door, on a plate, through the snow,\nto a house with two chairs. And he came back in tow,\nMr. Bell, for his dinner. He brought his own chair.\n(They had chairs. Dad said nothing, and set it right there.)\n\nAnd far in the north, with a notebook, brand-new,\nwith no columns at all (Santa said that would do),\nsat an elf, drawing four little faces. And when\nshe was done, she wrote, \"Last of November. Again.\"",
       "image": "images/16.webp",
       "textPosition": "top",
       "characters": [
@@ -462,5 +481,5 @@
     "Petals saves Hudson a seat and never keeps score. Grown-ups, who saved a seat for you?"
   ],
   "lookAndFind": "Find the sled built for one with four kids on it. Then look at Honeydip's new notebook: whose faces did she draw?",
-  "assetVersion": "honeydip4-2"
+  "assetVersion": "honeydip4-3"
 }

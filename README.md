@@ -11,6 +11,7 @@ Magical, read-aloud children's storybooks for little dreamers — a static site,
 - ⏱ **Auto page-turn** — press play and it reads the whole book, counting down (3, 5 or 10 seconds) before each page turn; tap ⏱ to change the wait or switch it off, remembered on this device
 - 🌙 **Wonder Together** — discussion questions + look-and-find after every book
 - Mobile/tablet/desktop responsive, parallax landing page, painted-storybook art
+- Tap-to-find pages: in *Honeydip and the House of Four*, the reader taps the hidden fox, reindeer and elf in the picture before the page turns.
 - Ruby's Dragon Bonds stories add brief cinematic embers, bubbles, and violet magic on page turns; reduced-motion preferences disable them.
 
 ## Adding a book
@@ -22,6 +23,15 @@ the first book) and 4:5 images in `images/`, then list the book in `books/series
 Optional `effect` on a cover or spread selects `embers`, `bubbles`, `vortex`,
 `bond` (fire and water), or `starlight`. Effects stay inside the illustration,
 finish within five seconds, and never intercept taps. Omit it for plain artwork.
+
+Optional `find` on a spread makes it a tap-to-find page:
+`{ "image": "images/12-find.webp", "prompt": "...", "done": "...", "targets": [{ "id", "name", "x", "y", "w", "h" }] }`.
+The reader opens on `find.image` (the characters still hidden), reads the page as usual, and
+holds Next, the arrow key, the swipe and the auto-turn until every target has been tapped;
+then the spread's own `image` fades in as the reveal. Targets are ellipses in percent of the
+picture (`x`, `y` centre; `w`, `h` size). The page moons always work, so a grown-up can skip,
+and a hint lights up after three misses or a wait. *Honeydip and the House of Four* pages 12
+and 13 use it.
 
 ## Local preview
 `python -m http.server` lacks HTTP Range support, so narration/word-sprite audio seeking

@@ -38,17 +38,17 @@ There was Sun, who is five, with one sock and one shoe.
 
 And last, holding on to the rail all the way,
 came Petals, who's four, nearly four, any day.
-Somewhere a grown-up said, "Coffee," and sighed.
+At the stove stood their dad, who said, "Coffee," and sighed.
 And there in the fruit bowl, two bright eyes went wide.
 
 ## 4. In the fruit bowl
 
-Between a banana and two tangerines
-sat the pinkest small person that anyone's seen:
+Two oranges sat in the bowl, and between
+stood the pinkest small person that anyone's seen:
 pink hat and pink dress and pink boots with a curl,
 white gloves with pink swirls, and a wave and a twirl.
 
-"Good morning!" she said. And a spoon hit the floor.
+"Good morning!" she said. And Dad's spoon hit the floor.
 Sun's mouth fell wide open. Then Glyden's. Then more.
 "She TALKS," whispered Hudson. "She's real," Petals said,
 as if she had known it all night in her bed.
@@ -109,7 +109,7 @@ and Sun crawled in under the couch, out of sight.
 They bumped in the hallway. They stepped on a shoe.
 
 They looked in the oven, the boots and the bread.
-They looked in the bathtub and under each bed.
+They looked under Mom. "I'm not hiding," she said.
 Three boys, in three rooms, in a terrible rush,
 found one sock, and a button, and somebody's brush.
 
@@ -168,8 +168,8 @@ of two boys, and a third, and a girl, which makes four.
 (Nobody touched her. She stood on a chair,
 well back from the hugging, and fixed up her hair.)
 
-Then out came her notebook. She licked her sharp lead.
-There were two tidy columns, with words at the head.
+Then out came her notebook. She opened it wide.
+Two columns. One pencil. One elf, full of pride.
 Under GOOD she wrote one tidy line, straight and true.
 Under BAD there was nothing. That column was new.
 
@@ -188,9 +188,9 @@ They had both seen a few Decembers before.
 ## 16. Ready or not
 
 So the house went to sleep, with its four in a row,
-and the tree lights still on, and the hush of the snow.
-And up on the sill, in her gloves with their swirl,
-sat an elf who quite liked these three boys and one girl.
+and two in the doorway, and hush, and the snow.
+"Good night, ma'am. And sir," said the elf from the sill.
+"I've got them from here." And she had. And she will.
 
 There were twenty-three hiding spots still left to find.
 (She had twenty-two picked. She was slightly behind.)

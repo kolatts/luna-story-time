@@ -17,11 +17,13 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE / 'honeydip'))
 n = int(sys.argv[1])
 pins = dict(a.split('=') for a in sys.argv[2:])
-slug = getattr(importlib.import_module(f'book{n}'), f'BOOK{n}')['slug']
+book = getattr(importlib.import_module(f'book{n}'), f'BOOK{n}')
+slug = book['slug']
+finds = [f'spread-{i:02d}-find' for i in sorted(book.get('find', {}))]  # hidden pictures for tap-to-find pages
 out_dir = HERE.parent.parent / 'books' / slug / 'images'
 out_dir.mkdir(parents=True, exist_ok=True)
 
-for name in ['cover'] + [f'spread-{i:02d}' for i in range(1, 17)]:
+for name in ['cover'] + [f'spread-{i:02d}' for i in range(1, 17)] + finds:
     base = f'honeydip{n}-{name}'
     found = {}
     for png in HERE.glob(f'*-{base}*/{base}*.png'):
@@ -32,6 +34,6 @@ for name in ['cover'] + [f'spread-{i:02d}' for i in range(1, 17)]:
     pin = pins.get(name)
     version = 1 if pin == 'base' else int(pin[1:]) if pin else max(found)
     src = found[version]
-    dst = out_dir / ('cover.webp' if name == 'cover' else f'{int(name[-2:]):02d}.webp')
+    dst = out_dir / ('cover.webp' if name == 'cover' else name[len('spread-'):] + '.webp')
     Image.open(src).convert('RGB').save(dst, 'WEBP', quality=82, method=6)
     print(f'{dst.name} <- {src.parent.name} ({dst.stat().st_size // 1024} KB)')

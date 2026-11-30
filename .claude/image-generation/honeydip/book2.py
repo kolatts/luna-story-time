@@ -1,5 +1,5 @@
 """Book Two of Honeydip's Christmas Mission. Text, vocab and image prompts in one place."""
-from common import BOOK, DAY, EVE, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
+from common import BOOK, DAY, EVE, FAMILY, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
 
 DONUTS = ("donuts of many kinds: white-frosted, pink-frosted with rainbow sprinkles, sugar-dusted, chocolate-topped")
 GOLD = "one special honey-dipped donut that shines golden"
@@ -257,16 +257,12 @@ and it feels like MORE donut. That sum isn't right."
 
 And one was left over. "You have it." "No, you!"
 Four kids, and one donut, and no one would chew.
-So they put it beside a cold cup, on a plate,
-for someone who'd said "Coffee". (That someone was late.)
+So it went up the stairs, on a plate, to the bed
+of their mom and their dad. "Is that glaze on your head?"
 """,
-     'bottom', ['glyden', 'hudson', 'sun', 'petals', 'honeydip'],
+     'bottom', KIDS + ['mom', 'dad'],
      [('counted', 'said the numbers, one, two, three, to find how many'), ('giving', 'handing something of yours to someone else')],
-     f"{HOME}, the kitchen counter. {DAY}. The four children stand on tiptoe in a row at the kitchen counter and, all "
-     f"together, carefully set down a small plate holding one last white-frosted donut next to a mug of coffee that "
-     f"has gone cold, as a present for a grown-up who is not there. Glyden scratches his head, puzzling over his "
-     f"sums; Hudson steadies the plate; Sun and Petals grin. Tiny Honeydip stands on the counter beside the mug, "
-     f"hands clasped, charmed. {TINY}. {NOTOUCH}. No fox or reindeer visible. {FOUR}.",
+     f"{HOME}, the parents' bedroom upstairs. {DAY}. Mom and Dad sit up side by side in their big bed under a quilt, only just woken, sleepy and surprised: Mom's bun is lopsided and her round glasses sit crooked, and Dad squints and points one finger at Sun's hair. They are in their sleep clothes: Mom in a teal long-sleeved pajama top, Dad in a rust-orange T-shirt. At the bedside the four children stand in a proud row. Hudson, in front, holds out a small plate with one last white-frosted donut toward his parents with both hands; Glyden counts on his fingers, puzzling over his sums; Sun grins with a shiny smear of glaze and a few sprinkles stuck in his wavy hair; little Petals rests her chin and both hands on the edge of the bed. No elf, no fox, no reindeer in this picture. {FAMILY}.",
      None),
 
     ("A scoop is a scoop",
@@ -292,21 +288,17 @@ So she left them. It wasn't what she'd wished to do.
     ("Over their heads",
      """Downstairs, by the tree, in the last of the light,
 four kids told the glaze-on-the-ceiling tale right
-from the start, and they laughed till they fell in a heap.
-(There is still glaze up there. It is there now, to keep.)
+from the start, to their parents, and laughed in a heap.
+(Dad looked up at the glaze. It is there now, to keep.)
 
 But Hudson, mid-laugh, with a smile on his face,
 looked over their heads, to a high, quiet place,
 where a small pink notebook lay shut, on a sill.
 Two marks. He could see them. He's seeing them still.
 """,
-     'bottom', KIDS,
+     'bottom', KIDS + ['mom', 'dad'],
      [('heap', 'a big, messy pile'), ('sill', 'the little ledge at the bottom of a window')],
-     f"{HOME}, the living room by the Christmas tree. {EVE}. Glyden, Sun and little Petals roll on the rug in a "
-     f"laughing heap, Sun pointing up at the ceiling. Hudson sits with them, still smiling, but his eyes have "
-     f"drifted up and away over their heads toward a high windowsill in the background, where a small closed pink "
-     f"notebook lies with a tiny pencil beside it. His smile is fading into worry. No elf, no fox, no reindeer in "
-     f"this picture. {FOUR}.",
+     f"{HOME}, the living room by the Christmas tree. {EVE}. Glyden, Sun and little Petals roll on the rug in a laughing heap, Sun pointing up at the ceiling. On the sofa behind the children sit Mom and Dad: Mom laughs with one hand over her mouth, and Dad, a mug in his hand, tilts his head back to look straight up at the ceiling with a resigned, amused face. Hudson sits on the rug with the heap, still smiling, but his eyes have drifted up and away over everyone's heads toward a high windowsill in the background, where a small closed pink notebook lies with a tiny pencil beside it. His smile is fading into worry. No elf, no fox, no reindeer in this picture. {FAMILY}.",
      None),
 
     ("Nineteen sleeps",
@@ -360,9 +352,6 @@ BOOK2 = {
              "them is a flat upstairs landing and a wall, no steps going up behind them, no Christmas tree nearby; "
              "the stairs go DOWN in front of them. Hudson holds TWO separate pieces of one chocolate donut, one "
              "piece in each hand, and holds the bigger piece out to Petals."),
-        13: ("Tiny Honeydip stands on the counter on the FAR side of the coffee mug, behind it, away from the "
-             "children, with clear empty counter between her and every child's hand. Her braids hang on her own "
-             "shoulders and touch no one."),
         14: ("Under the grey cloud there are EXACTLY two tally marks, two short pencil strokes, no more. She holds "
              "the pencil upside down with its pink eraser tip pointing DOWN, hovering just above those two marks; "
              "the pencil's sharp point is up in the air."),

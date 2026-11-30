@@ -1,5 +1,5 @@
 """Book Three of Honeydip's Christmas Mission. Text, vocab and image prompts in one place."""
-from common import BOOK, DAY, EVE, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, TINY
+from common import BOOK, DAY, EVE, FAMILY, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, TINY
 
 # Honeydip after the touch: this replaces her normal sheet on the spreads listed in sheet_overrides.
 GREY_SHEET = ("Honeydip, in this picture ONLY, has lost all her color and her magic: she is a tiny girl Christmas elf about as tall as a milk carton, with pointed elf ears and two short braids, wearing a Christmas hat with a fluffy brim and pom-pom, a long-sleeved tunic dress with fluffy trim, striped stockings, curly-toed boots and gloves, but EVERYTHING about her is pale GREY, like a soft pencil drawing: grey hat, grey dress, grey stockings, grey boots, grey hair, grey face, no pink anywhere on her, no blush, no lipstick, no swirls on her gloves. She lies or sits completely stiff and still like a little cloth doll, eyes closed, peaceful, not hurt, not frightening.")
@@ -179,14 +179,14 @@ looked out of the window. And started to speak.
 "Next door, Mr. Bell has two big window chairs.
 And he sits in his own. And there's no one in theirs."
 
-So they packed up four donuts, store-bought, on a plate,
-and with mitts tucked the elf in a basket. "Sit straight,"
-said Petals, to her. And then out the four go,
-with a fox and a reindeer, through knee-deep new snow.
+They asked Mom for four donuts, store-bought, and a plate.
+They asked Dad for a snow spade. And neither said, "Wait."
+Glyden's mitts put the elf in a basket. And so
+out they went, all four kids, through the knee-deep new snow.
 """,
-     'bottom', KIDS + ['sparkle', 'shiny', 'honeydip'],
-     [('basket', 'a carrier woven out of thin sticks, with a handle'), ('tucked', 'put somewhere snug and safe')],
-     f"Bright snowy winter day outdoors, deep fresh snow, blue sky. The four children walk in a line through knee-deep snow across a front yard toward the small neat house next door, which has a snowy porch and a big front window. {COATS}. Hudson leads, carrying a plate of four donuts covered with a cloth; Glyden carries {BASKET} by its handle, and tucked inside the basket, only her grey hat and grey face showing, sits tiny Honeydip, pale GREY with no pink at all, still as a doll. Sun and little Petals follow, Petals lifting her knees high. Sparkle the white baby fox bounds through the snow beside them and Shiny the little reindeer trots ahead. {TINY}. {NOTOUCH}. {FOUR}.",
+     'bottom', KIDS + ['mom', 'dad', 'sparkle', 'shiny', 'honeydip'],
+     [('basket', 'a carrier woven out of thin sticks, with a handle'), ('neither', 'not this one, and not that one')],
+     f"Bright snowy winter day outdoors, deep fresh snow, blue sky. The four children trudge in a line through knee-deep snow across their own front yard, walking toward the viewer and away from their house. The children wear winter coats and woolly hats in their own colors over their usual clothes: Hudson forest green, Glyden blue (with his round glasses), Sun sunny yellow, Petals lavender. Hudson leads, carrying a plate of four donuts covered with a cloth; Glyden carries a small wicker basket lined with a red knitted mitten by its handle, and tucked inside the basket, only her grey hat and grey face showing, sits tiny Honeydip, pale GREY with no pink at all, still as a doll. Sun carries a snow shovel over his shoulder, and little Petals follows, lifting her knees high. Sparkle the white baby fox bounds through the snow beside them and Shiny the little reindeer trots ahead. Behind them, in the background, stands their cozy two-story house, and in its open front door stand Mom and Dad side by side, small in the distance, watching the children go and not following: Mom hugs her own arms against the cold, and Dad holds a steaming mug. {TINY}. {NOTOUCH}. {FAMILY}.",
      None),
 
     ("Mr. Bell",
@@ -279,6 +279,8 @@ BOOK3 = {
     'refrain_spreads': {13, 14, 16},
     'the_end': 'The End — for today. Eleven sleeps to go.',
     'spreads': T,
+    # Narration only: words the voice could say two ways (IPA). The page text is untouched.
+    'pronunciations': {16: {'bow': 'baʊ'}},
     'prompt_fixes': {
         13: ("Mr. Bell has thin soft white hair across the top of his head (he is NOT bald) and grey-white eyebrows, "
              "with his gold-rimmed glasses on his nose."),

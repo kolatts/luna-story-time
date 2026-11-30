@@ -132,10 +132,10 @@ looked out of the window. And started to speak.
 "Next door, Mr. Bell has two big window chairs.
 And he sits in his own. And there's no one in theirs."
 
-So they packed up four donuts, store-bought, on a plate,
-and with mitts tucked the elf in a basket. "Sit straight,"
-said Petals, to her. And then out the four go,
-with a fox and a reindeer, through knee-deep new snow.
+They asked Mom for four donuts, store-bought, and a plate.
+They asked Dad for a snow spade. And neither said, "Wait."
+Glyden's mitts put the elf in a basket. And so
+out they went, all four kids, through the knee-deep new snow.
 
 ## 12. Mr. Bell
 

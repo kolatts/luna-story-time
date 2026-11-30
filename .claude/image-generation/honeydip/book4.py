@@ -1,5 +1,5 @@
 """Book Four of Honeydip's Christmas Mission, the finale. Text, vocab and image prompts in one place."""
-from common import BOOK, DAY, EVE, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
+from common import ANATOMY, BOOK, DAY, EVE, FAMILY, FOUR, HOME, KIDS, NOKIDS, NOTOUCH, PJS, TINY, TRIO
 
 POLE = ("Inside Santa's great hall at the North Pole: warm timber beams, glowing lanterns, garlands, shelves of toys, "
         "a big cozy red armchair, snow at tall frosted windows")
@@ -19,14 +19,9 @@ He washed every dish, and the clean ones beside.
 He counted out loud, so the elf wouldn't miss:
 "That's SEVEN! That's EIGHT! Did you write it? Write THIS!"
 """,
-     'bottom', ['hudson', 'honeydip'],
+     'bottom', ['hudson', 'mom', 'dad', 'honeydip'],
      [('slippers', 'soft, cozy shoes for wearing indoors'), ('broom', 'a brush on a long stick for sweeping the floor')],
-     f"{HOME}, the kitchen very early, soft blue dawn light at the window and one warm lamp. Hudson, in forest-green "
-     f"pajamas and slippers, sweeps the floor furiously with a big broom in one hand while holding up a soapy clean "
-     f"plate in the other, calling out proudly, eager and frantic. A tall wobbly tower of freshly washed dishes "
-     f"stands on the counter, soap bubbles floating. On the counter tiny Honeydip, just woken, sits up in a teacup "
-     f"bed with a tiny blanket, rubbing one eye, baffled. {TINY}. {NOTOUCH}. Exactly Hudson and Honeydip, no other "
-     f"characters.",
+     f"{HOME}, the parents' bedroom very early, soft blue dawn light at the window and one warm lamp. A funny scene: Mom and Dad lie flat on their backs in their big bed, tucked in tightly right up to their chins under a perfectly smooth, perfectly made quilt, only their heads showing on the pillows, both wide awake and baffled, sliding their eyes sideways toward each other; Mom's round glasses are on, Dad's bald head and dark beard show above the quilt. Standing beside the bed, Hudson, in forest-green pajamas and slippers, proudly smooths the last wrinkle out of the quilt with one hand and holds a broom upright in the other, calling out a number, eager and frantic. On the bedside table tiny Honeydip, just woken, sits up in a teacup bed with a tiny blanket, rubbing one eye, baffled. {TINY}. {NOTOUCH}. Exactly one child, Hudson, exactly two adults, Mom and Dad, and Honeydip. No other people. {ANATOMY}.",
      None),
 
     ("Forty good things",
@@ -53,7 +48,7 @@ not a bit any better than back at thing one.
     ("It doesn't work that way",
      """"How many?" he asked her. "How many till I'm
 on the GOOD side for certain? I'm all out of time."
-And Honeydip gently laid down her sharp lead.
+Then gently, so gently, and shaking her head,
 "It doesn't work that way," she finally said.
 
 "Then how DOES it work?" And the elf, who knew lots,
@@ -121,15 +116,9 @@ till Petals took hold of his sleeve, unafraid,
 and tugged him up front, where the window was clear.
 Then she blew one small kiss. And it got there, from here.
 """,
-     'top', KIDS + TRIO,
+     'top', KIDS + ['mom', 'dad'] + TRIO,
      [('report', 'tell someone everything you found out'), ('sleeve', 'the part of a shirt that covers your arm')],
-     f"{HOME}, at a big living-room window. {EVE}, Christmas Eve, snow falling. On the windowsill, ready to leave, "
-     f"tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and "
-     f"her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but "
-     f"misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and "
-     f"Sun wave; little Petals holds Hudson by the sleeve of his hoodie, having pulled him to the front, and blows "
-     f"a kiss with her free hand; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through "
-     f"the air from Petals toward the elf. {TINY}. {NOTOUCH}. {FOUR}.",
+     f"{HOME}, at a big living-room window. {EVE}, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals holds Hudson by the sleeve of his hoodie, having pulled him to the front, and blows a kiss with her free hand; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. {TINY}. {NOTOUCH}. {FAMILY}.",
      'starlight'),
 
     ("North",
@@ -179,7 +168,7 @@ One grabbed me. One fetched me a ladle. One said,
 
 They went to a neighbor's. They shoveled. They sat.
 They grabbed, and they shouted. They glazed Shiny. That's that."
-She read the GOOD side. Then she read all the BAD.
+She went down the GOOD side. Then all down the BAD.
 They were just the same length. It was all that she had.
 """,
      'bottom', ['honeydip', 'santa', 'shiny', 'sparkle'],
@@ -243,18 +232,14 @@ There was Glyden, and Sun, and one small sleepy she,
 and Hudson. All squished. And you'd miss it, you know,
 if you blinked. It's a minute. It's quick. Then you go.
 """,
-     'top', KIDS,
+     'top', KIDS + ['mom', 'dad'],
      [('ribbon', 'a long, pretty strip for tying a bow'), ('squished', 'squeezed in close together')],
-     f"{HOME}, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of "
-     f"Christmas tree lights coming up from downstairs. The four children sit squished together in one sleepy, "
-     f"happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun "
-     f"yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. {PJS}. No presents visible "
-     f"yet. No elf, no fox, no reindeer. {FOUR}.",
+     f"{HOME}, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of Christmas tree lights coming up from downstairs. In the foreground the four children sit squished together in one sleepy, happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. {PJS}. In the background, down the short upstairs hallway behind them, a bedroom door stands open and Mom and Dad stand in the doorway, small and quiet, watching the four children without a word: Mom has one hand pressed to her chest, and Dad holds a mug; they stay where they are. No presents visible yet. No elf, no fox, no reindeer. {FAMILY}.",
      'starlight'),
 
     ("Not for Hudson",
      """Then down! To the tree! There were boxes and bows!
-And Hudson read tags. "This is Sun's. And this goes
+And Hudson checked tags. "This is Sun's. And this goes
 to Glyden. And Petals, here's yours." He was quick.
 He was helpful. He smiled. It's a very old trick.
 
@@ -318,7 +303,7 @@ one to give to somebody. Love, Honeydip. (Me.)"
      """The thirteenth went next door, on a plate, through the snow,
 to a house with two chairs. And he came back in tow,
 Mr. Bell, for his dinner. He brought his own chair.
-(They had chairs. No one said so. They set it right there.)
+(They had chairs. Dad said nothing, and set it right there.)
 
 And far in the north, with a notebook, brand-new,
 with no columns at all (Santa said that would do),
@@ -347,7 +332,14 @@ BOOK4 = {
     'refrain_spreads': {11, 14, 16},
     'the_end': 'The End — until the last night of next November.',
     'spreads': T,
+    # Narration only: words the voice could say two ways (IPA). The page text is untouched.
+    'pronunciations': {13: {'bows': 'boʊz'}},
     'prompt_fixes': {
+        12: ("Hudson sits at the LEFT end of the row and both of his hands rest on the quilt on his own knees. Nobody's "
+             "arm reaches behind or around the group: every visible hand is close to its owner's own body, and no hand "
+             "rests on another child's shoulder. Each child has exactly two arms and two hands. "
+             "Hudson wears matching forest-green pajamas printed with small gold stars, top and bottoms (not plaid, "
+             "not a hoodie), the same pajamas as on the next page."),
         8: ("Santa wears small round gold-rimmed glasses and has bare hands. Honeydip is TINY next to him, no taller "
             "than his hand is long, and her notebook has a pink cover. Each background elf has exactly two hands."),
         11: ("Santa wears small round gold-rimmed glasses and has bare hands, no gloves. His red coat is whole and "
@@ -370,7 +362,7 @@ BOOK4 = {
     'cover_prompt': (
         f"{POLE}. Generous open space across the upper third of the picture (warm timber beams hung with garlands "
         f"and glowing lanterns). In the lower middle, tiny Honeydip stands on a wooden footstool, proudly holding "
-        f"her small pink notebook up high over her head with both hands, with a brave, happy grin. Beside her "
+        f"her small closed pink notebook up high in ONE raised hand, like a trophy, her other hand resting on her hip, with a brave, happy grin; both of her arms are clearly visible from shoulder to glove, each joined to its own shoulder, and she has exactly two arms and two gloved hands. Beside her "
         f"stand Shiny the little reindeer and Sparkle the white baby fox. Behind her, large and warm, Santa leans "
         f"forward in his big red armchair, smiling down at her with twinkling eyes. No children, no other elves."),
     'cover_effect': 'starlight',

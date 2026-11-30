@@ -51,8 +51,11 @@ Christmas morning.
 - **Donuts** run through the whole series. Honeydip is named for one. She brings a box of twelve
   North Pole donuts in Book Two, the kids carry donuts to a neighbor in Book Three, and a donut is
   part of the last gift in Book Four.
-- **Grown-ups** stay off-frame, the way the cook does in the Ruby books. Santa is the one exception
-  (Book Four only; see Open decisions).
+- **Mom and Dad are on the page** (Sunny's change, 2026-11-29: "have the parents be a larger part of
+  the books"). They can see and hear Honeydip, and she calls them "ma'am" and "sir", like the client's
+  management. They are warm, tired and in the background of the kids' story: they never solve a
+  problem for the kids, never diagnose Hudson, and never touch the elf. The first version of the
+  series kept every grown-up off-frame; Santa and Mr. Bell were the only exceptions.
 
 ### Guardrails
 
@@ -153,8 +156,13 @@ never be explained. Write every book against this list.
 - **The neighbor in Book Three is alone this year, and the book never says why.** Show it in the
   picture: two chairs, one coat on the hook. The kids do not ask. The adult reading will know.
 - **Petals gives first, every time.** The littlest one teaches, and no one in the book notices.
-- **The grown-ups of the house are just off the page and clearly tired:** a mug of coffee gone
-  cold, a half-wrapped box, a roll of tape stuck to a slipper. December as parents live it.
+- **Mom and Dad are tired, kind and deliberately not in charge of the plot.** Dad says "Coffee" and
+  drops his spoon when the fruit bowl says good morning. Mom wraps presents while boys search under
+  her. They sleep through the donut war and get the last donut in bed. In Book Three they find the
+  kids a plate and a snow spade "and neither said, 'Wait,' or 'What's this about?'": the hard part of
+  parenting, which is standing in the doorway. On Christmas morning they are in a doorway again,
+  watching the minute the text says you would miss if you blinked. Honeydip's bedtime line to them,
+  "I've got them from here," is a shift change between colleagues. December as parents live it.
   (Never use this to wink that the elf is pretend. See Guardrails.)
 
 **Lines that land twice**
@@ -220,6 +228,35 @@ Any of these can be changed; the cost is a text edit plus regenerating that page
 - In Book Three the kids find Honeydip the next morning; the garbage truck idea was dropped as too
   frightening.
 
+### Changes after publication (2026-11-29 and 30, Sunny's requests)
+
+- **Mom and Dad joined the books.** Sunny chose their looks from five concepts: Mom from concept B
+  with light-brown hair, Dad from concept E. Where they appear: Book One 3 (Dad at the stove), 4
+  (Dad's spoon), 9 (Mom wrapping), 16 (both in the doorway); Book Two 13 (the last donut goes up to
+  their bed) and 15 (the sofa); Book Three 11 (the send-off); Book Four 1 (the
+  "people inside" the made bed), 6 and 12 (pictures only) and 16 (Dad sets Mr. Bell's chair).
+  Sunny did not say what the kids call them; "Mom and Dad" was my call.
+- **Tap-to-find pages.** Book One 12 and 13 open on a picture with the hiders still hidden; the
+  reader taps Sparkle and Shiny, then Honeydip, before the page will turn. See "Tap-to-find pages".
+  Sunny asked for "a page where the reader can find the elf, the fox, and Shiny"; putting it at
+  Book One's hunt only was my call.
+- **Book One 4 says oranges.** Sunny asked for the fruit line to change; the picture shows two
+  oranges, so the couplet is now "Two oranges sat in the bowl, and between / stood the pinkest
+  small person that anyone's seen". The request was ambiguous (it named both fruits), so check with
+  Sunny before changing it again.
+- **No heteronyms at a rhyme.** "She licked her sharp lead" was read aloud as *leed* and broke the
+  rhyme. Both "lead" lines are rewritten (Book One 14, Book Four 3). The narrator cannot be heard
+  from here, so never end a line on a word with two pronunciations (lead, read, bow, tear, wind).
+  Past-tense "read" was written out of Book Four 9 and 13; "bow" (Book Three 16) and "bows" (Book
+  Four 13) carry a `pronunciations` override in the spec, which the narration script turns into IPA.
+- **A proofreader reads every revision before it is narrated.** This round it caught a line that
+  made Dad sound like the one hiding the elf ("Dad got less sleep", next to the hiding game; cut),
+  and a send-off that no longer said how the elf got into her basket (the kids ask, the parents
+  hand things over, and Glyden's mitts do the lifting). Any line that puts a parent near the hiding
+  game is a risk: read it as a suspicious six-year-old would.
+- **Anatomy pass.** Sunny spotted an arm "in a weird spot" on the Book Four cover and asked for
+  every picture to be checked for bad anatomy. See art invariant 17.
+
 ## Characters
 
 Sunny and Luna picked the looks from five concepts: the four kids from concept E, and Honeydip,
@@ -241,6 +278,12 @@ Sparkle and Shiny from concept A. The combined image is the series reference,
 - **Petals, almost 4:** smallest, one side braid with a lavender bow, flower clip, lavender dress.
   Never pink.
 - **Mr. Bell:** white beard, gold-rimmed glasses, mustard cardigan. **Santa:** classic, kind, never stern.
+- **Mom:** mid-thirties, LIGHT-BROWN curly hair in a messy bun with a pencil through it, round
+  glasses, teal chunky sweater, dark leggings, cream slippers, a roll of tape on her wrist.
+- **Dad:** late thirties, shaved bald head, short dark beard, gap-toothed grin like Sun's, rust-orange
+  hoodie, jeans, brown slippers, usually a mug of coffee. Their reference image is
+  `.claude/image-generation/261129-honeydip-parents-reference/honeydip-parents-reference.png`.
+  A tracked copy is `books/honeydip-parents-reference.webp` (the PNG folder is gitignored).
 
 ## Art invariants (check every image as a SET)
 
@@ -263,7 +306,11 @@ Sparkle and Shiny from concept A. The combined image is the series reference,
    leans toward indigo night and lavender stone. Every prompt must say where and when: "inside a
    cozy family home, warm lamplight, Christmas tree, bright winter morning" or "snowy night seen
    through the window". Do not edit style.md.
-9. **Grown-ups** are never in frame, not even as shadows, except Santa in Book Four.
+9. **Grown-ups:** Mom and Dad appear only on the pages listed under "Changes after publication";
+   every other family page still says "no adults". A page with a parent lists `mom` or `dad` in its
+   characters, which makes the build use the two-reference preamble and the generator attach the
+   parents reference as a second `--edit` image. Use the `FAMILY` count block (four children, two
+   adults) instead of `FOUR`. Santa is in Book Four only; Mr. Bell in Books Three and Four.
 10. **Every picture is generated with the reference image attached** (`generate-honeydip.py` passes
    it through `--edit`). The prompt opens by saying the reference is a design guide only and that
    the room, poses and composition must not be copied. This held all seven characters on-model far
@@ -304,4 +351,30 @@ Sparkle and Shiny from concept A. The combined image is the series reference,
    thought about pink"), Hudson's confession names what he did instead of diagnosing himself, and
    Honeydip leads her report with the donut line. Keep to this: when a line explains a feeling, replace
    it with what the character did.
+17. **Anatomy (2026-11-30).** Every picture was read at full size by a reviewer whose only job was
+   limbs: two arms per person, each traced to a shoulder, five fingers, no floating or extra hands,
+   animals with four legs. The Book Four cover (a glove with no arm, from "holds the notebook over
+   her head with both hands") was redrawn with one raised hand and the other on her hip. A hand
+   resting on a far sibling's shoulder reads as an arm twice too long: say "every visible hand is
+   close to its owner's own body". Small defects (a third glove, a sixth finger) are best repaired
+   by EDITING the page's own master with "keep everything the same and change ONLY this", which
+   keeps the audited composition; a full regeneration invites new mistakes. Put `ANATOMY` from
+   `common.py` on any page with an adult or a crowd.
 
+## Tap-to-find pages
+
+A spread with a `find` block in `book.json` is a find page. The reader (`js/reader.js`, "Tap-to-find
+pages") opens it on `find.image`, a picture with the hiders still hidden, reads the verse as usual
+(the words are the clues), and blocks Next, the arrow key, the swipe and the auto-turn until every
+target has been tapped. Then the spread's ordinary picture fades in as the reveal. The page moons
+are never blocked, so a grown-up can skip. Three misses, or twelve seconds after the reading ends,
+light up a hint.
+
+- In the spec: `'find': {12: {'prompt', 'done', 'targets', 'edit_prompt'}}`. `edit_prompt` is used
+  to make the hidden picture by EDITING the reveal's master
+  (`generate-honeydip.py <gen> 1 spread-12-find`), so both pictures share a composition.
+  `install-honeydip-art.py` installs it as `images/12-find.webp`.
+- Targets are ellipses: `x`, `y` (centre) and `w`, `h` in percent of the picture. Measure them on
+  the installed find picture and re-measure if it is redrawn. Then click each one for real at phone
+  and desktop width; the picture does not pan on a find page, so percentages hold.
+- The verse on a find page must name where each hider is, because the narration is the clue.

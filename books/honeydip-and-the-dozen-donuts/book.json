@@ -54,6 +54,16 @@
       "id": "petals",
       "name": "Petals",
       "sheet": "Petals: a girl who is almost four, the smallest of the four children, warm brown skin, long dark-brown hair in one side braid tied with a small lavender bow, a lavender flower clip in her hair, big dark brown eyes, a short-sleeved lavender dress. She never wears pink."
+    },
+    {
+      "id": "mom",
+      "name": "Mom",
+      "sheet": "Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair piled up in a loose messy bun with a pencil stuck through it and loose curls around her face, round dark-rimmed glasses, dark brown eyes, a teal chunky cable-knit sweater, dark leggings and cream fluffy slippers, often with a roll of wrapping tape around one wrist like a bracelet. Warm, quick and a little tired. An adult, clearly taller than Hudson."
+    },
+    {
+      "id": "dad",
+      "name": "Dad",
+      "sheet": "Dad: the children's father, late thirties, warm brown skin, a shaved bald head, a short neat dark beard, thick dark eyebrows, dark brown eyes, a wide friendly gap-toothed grin, no glasses, a rust-orange hoodie, blue jeans and brown slippers, often holding a mug of coffee. Big, gentle and a little tired. An adult, the tallest person in the house."
     }
   ],
   "cover": {
@@ -355,15 +365,16 @@
     {
       "number": 13,
       "title": "The last one",
-      "text": "When the giving was done, Glyden counted once more.\n\"We each got LESS donut than we had before,\nand it feels like MORE donut. That sum isn't right.\"\n\"It's a North Pole sum,\" said the elf, with delight.\n\nAnd one was left over. \"You have it.\" \"No, you!\"\nFour kids, and one donut, and no one would chew.\nSo they put it beside a cold cup, on a plate,\nfor someone who'd said \"Coffee\". (That someone was late.)",
+      "text": "When the giving was done, Glyden counted once more.\n\"We each got LESS donut than we had before,\nand it feels like MORE donut. That sum isn't right.\"\n\"It's a North Pole sum,\" said the elf, with delight.\n\nAnd one was left over. \"You have it.\" \"No, you!\"\nFour kids, and one donut, and no one would chew.\nSo it went up the stairs, on a plate, to the bed\nof their mom and their dad. \"Is that glaze on your head?\"",
       "image": "images/13.webp",
       "textPosition": "bottom",
       "characters": [
-        "glyden",
         "hudson",
+        "glyden",
         "sun",
         "petals",
-        "honeydip"
+        "mom",
+        "dad"
       ],
       "vocab": [
         {
@@ -375,7 +386,7 @@
           "definition": "handing something of yours to someone else"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the kitchen counter. Bright cheerful winter morning daylight. The four children stand on tiptoe in a row at the kitchen counter and, all together, carefully set down a small plate holding one last white-frosted donut next to a mug of coffee that has gone cold, as a present for a grown-up who is not there. Glyden scratches his head, puzzling over his sums; Hudson steadies the plate; Sun and Petals grin. Tiny Honeydip stands on the counter beside the mug, hands clasped, charmed. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. No fox or reindeer visible. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people. IMPORTANT: Tiny Honeydip stands on the counter on the FAR side of the coffee mug, behind it, away from the children, with clear empty counter between her and every child's hand. Her braids hang on her own shoulders and touch no one.",
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the parents' bedroom upstairs. Bright cheerful winter morning daylight. Mom and Dad sit up side by side in their big bed under a quilt, only just woken, sleepy and surprised: Mom's bun is lopsided and her round glasses sit crooked, and Dad squints and points one finger at Sun's hair. They are in their sleep clothes: Mom in a teal long-sleeved pajama top, Dad in a rust-orange T-shirt. At the bedside the four children stand in a proud row. Hudson, in front, holds out a small plate with one last white-frosted donut toward his parents with both hands; Glyden counts on his fingers, puzzling over his sums; Sun grins with a shiny smear of glaze and a few sprinkles stuck in his wavy hair; little Petals rests her chin and both hands on the edge of the bed. No elf, no fox, no reindeer in this picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people.",
       "refrain": true
     },
     {
@@ -402,14 +413,16 @@
     {
       "number": 15,
       "title": "Over their heads",
-      "text": "Downstairs, by the tree, in the last of the light,\nfour kids told the glaze-on-the-ceiling tale right\nfrom the start, and they laughed till they fell in a heap.\n(There is still glaze up there. It is there now, to keep.)\n\nBut Hudson, mid-laugh, with a smile on his face,\nlooked over their heads, to a high, quiet place,\nwhere a small pink notebook lay shut, on a sill.\nTwo marks. He could see them. He's seeing them still.",
+      "text": "Downstairs, by the tree, in the last of the light,\nfour kids told the glaze-on-the-ceiling tale right\nfrom the start, to their parents, and laughed in a heap.\n(Dad looked up at the glaze. It is there now, to keep.)\n\nBut Hudson, mid-laugh, with a smile on his face,\nlooked over their heads, to a high, quiet place,\nwhere a small pink notebook lay shut, on a sill.\nTwo marks. He could see them. He's seeing them still.",
       "image": "images/15.webp",
       "textPosition": "bottom",
       "characters": [
         "hudson",
         "glyden",
         "sun",
-        "petals"
+        "petals",
+        "mom",
+        "dad"
       ],
       "vocab": [
         {
@@ -421,7 +434,7 @@
           "definition": "the little ledge at the bottom of a window"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the living room by the Christmas tree. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window. Glyden, Sun and little Petals roll on the rug in a laughing heap, Sun pointing up at the ceiling. Hudson sits with them, still smiling, but his eyes have drifted up and away over their heads toward a high windowsill in the background, where a small closed pink notebook lies with a tiny pencil beside it. His smile is fading into worry. No elf, no fox, no reindeer in this picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once. No other children, no adults, no other people. IMPORTANT: The closed pink notebook lies on a high windowsill in the upper RIGHT corner of the picture. Hudson sits at the left of the heap with his head turned to the right and his eyes looking up at the notebook, directly at it. Every shoe and foot clearly belongs to one of the four children."
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the living room by the Christmas tree. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window. Glyden, Sun and little Petals roll on the rug in a laughing heap, Sun pointing up at the ceiling. On the sofa behind the children sit Mom and Dad: Mom laughs with one hand over her mouth, and Dad, a mug in his hand, tilts his head back to look straight up at the ceiling with a resigned, amused face. Hudson sits on the rug with the heap, still smiling, but his eyes have drifted up and away over everyone's heads toward a high windowsill in the background, where a small closed pink notebook lies with a tiny pencil beside it. His smile is fading into worry. No elf, no fox, no reindeer in this picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: The closed pink notebook lies on a high windowsill in the upper RIGHT corner of the picture. Hudson sits at the left of the heap with his head turned to the right and his eyes looking up at the notebook, directly at it. Every shoe and foot clearly belongs to one of the four children."
     },
     {
       "number": 16,
@@ -458,5 +471,5 @@
     "Honeydip could have rubbed out the two marks, and she didn't. Grown-ups, would you have?"
   ],
   "lookAndFind": "Glaze went everywhere! Can you find it on the ceiling, on a chair, and on a reindeer? And where did the last donut end up?",
-  "assetVersion": "honeydip2-2"
+  "assetVersion": "honeydip2-3"
 }

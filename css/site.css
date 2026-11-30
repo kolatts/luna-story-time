@@ -356,6 +356,56 @@ body.reader-body { background: radial-gradient(120% 100% at 50% 0%, #2b2452 0%, 
   100% { transform: scale(1.07) translateY(-2%); }
 }
 @media (prefers-reduced-motion: reduce) { .art-frame.kenburns img { animation: none; } }
+
+/* Tap-to-find pages: hotspots over a still picture, a banner along the bottom, a fade to the reveal. */
+.art-frame.find-art { cursor: pointer; touch-action: manipulation; }
+.find-spot {
+  position: absolute; z-index: 3; transform: translate(-50%, -50%);
+  padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; transition: opacity .6s ease;
+}
+.find-spot:focus-visible { outline: 3px dashed var(--gold); outline-offset: 2px; }
+.find-spot.hint {
+  box-shadow: 0 0 0 3px rgba(232,196,106,.9), 0 0 26px 8px rgba(232,196,106,.55);
+  animation: findHint 1.4s ease-in-out infinite;
+}
+.find-spot.found {
+  cursor: default;
+  box-shadow: 0 0 0 4px var(--gold), 0 0 30px 10px rgba(232,196,106,.7), inset 0 0 24px rgba(255,255,255,.35);
+  animation: findPop .5s ease;
+}
+.find-name {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: .2rem .7rem; border-radius: 999px; white-space: nowrap;
+  background: rgba(27,27,58,.9); color: var(--gold-soft); border: 1px solid rgba(232,196,106,.6);
+  font-family: "Andika", system-ui, sans-serif; font-weight: 700; font-size: 1rem;
+}
+.find-miss {
+  position: absolute; z-index: 3; width: 46px; height: 46px; margin: -23px 0 0 -23px;
+  border-radius: 50%; border: 3px solid rgba(255,255,255,.85); pointer-events: none;
+  animation: findMiss .55s ease-out forwards;
+}
+.find-banner {
+  position: absolute; z-index: 4; left: .6rem; right: .6rem; bottom: .6rem; margin: 0;
+  padding: .5rem .9rem; border-radius: 999px; pointer-events: none; text-align: center;
+  background: rgba(27,27,58,.9); color: var(--gold-soft); border: 1px solid rgba(232,196,106,.55);
+  font-weight: 700; font-size: .98rem; line-height: 1.25; box-shadow: 0 6px 18px rgba(0,0,0,.45);
+}
+.find-banner.won { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+.find-banner.nudge { animation: findNudge .45s ease; }
+.art-frame img.find-reveal { position: absolute; inset: 0; z-index: 1; opacity: 0; transition: opacity .9s ease; }
+.art-frame img.find-reveal.show { opacity: 1; }
+.art-frame.revealed .find-spot { opacity: 0; pointer-events: none; }
+.ctrl-btn.locked { opacity: .45; }
+.ctrl-btn.unlocked { animation: findPop .6s ease 2; }
+@keyframes findHint { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+@keyframes findPop { 0% { scale: .7; } 60% { scale: 1.12; } 100% { scale: 1; } }
+@keyframes findMiss { 0% { opacity: .9; scale: .3; } 100% { opacity: 0; scale: 1.5; } }
+@keyframes findNudge { 0%, 100% { translate: 0; } 25% { translate: -7px; } 75% { translate: 7px; } }
+@media (prefers-reduced-motion: reduce) {
+  .find-spot.hint, .find-spot.found, .find-miss, .find-banner.nudge, .ctrl-btn.unlocked { animation: none; }
+  .art-frame img.find-reveal { transition: none; }
+}
 .art-placeholder {
   position: absolute; inset: 0; display: grid; place-items: center;
   color: var(--stone); font-size: 3rem;
