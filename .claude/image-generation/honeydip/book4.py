@@ -118,7 +118,7 @@ Then she blew one small kiss. And it got there, from here.
 """,
      'top', KIDS + ['mom', 'dad'] + TRIO,
      [('report', 'tell someone everything you found out'), ('sleeve', 'the part of a shirt that covers your arm')],
-     f"{HOME}, at a big living-room window. {EVE}, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals holds Hudson by the sleeve of his hoodie, having pulled him to the front, and blows a kiss with her free hand; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. {TINY}. {NOTOUCH}. {FAMILY}.",
+     f"{HOME}, at a big living-room window. {EVE}, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals stands at the very front beside Hudson, having just pulled him forward by his sleeve, and blows a kiss with one hand, her other arm loose at her side; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. {TINY}. {NOTOUCH}. {FAMILY}.",
      'starlight'),
 
     ("North",
@@ -348,8 +348,9 @@ BOOK4 = {
         14: ("Hudson wears matching forest-green pajamas printed with small gold stars, top and bottoms (not a "
              "hoodie, not plaid). Petals wears lavender long-sleeved pajamas."),
         6: ("Hudson and Petals stand side by side at the FRONT of the group, the two children nearest the window "
-            "and the elf. Petals's hand visibly grips the sleeve of Hudson's green hoodie at his wrist. Glyden and "
-            "Sun stand just behind them. Honeydip has her small pink notebook tucked under her arm."),
+            "and the elf; Glyden and Sun stand just behind them. Petals does ONE thing with her hands: one hand at "
+            "her lips blowing the kiss, the other arm at her side. (Asking for the kiss and a grip on Hudson's "
+            "sleeve in one picture gave her a forked forearm, then a third hand.)"),
         9: ("Honeydip is TINY next to Santa: she is no taller than Santa's hand is long, shorter than his boot, and "
             "her whole body is smaller than his beard. The footstool she stands on is small and low. Her notebook "
             "has a pink cover."),

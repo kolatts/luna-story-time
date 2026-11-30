@@ -360,6 +360,13 @@ Sparkle and Shiny from concept A. The combined image is the series reference,
    by EDITING the page's own master with "keep everything the same and change ONLY this", which
    keeps the audited composition; a full regeneration invites new mistakes. Put `ANATOMY` from
    `common.py` on any page with an adult or a crowd.
+   The four reviewers found no page needing a full redraw and about twenty with a small defect; each
+   was repaired by edit, then a second reviewer re-checked the repairs at 2x to 8x and five went round
+   again. Known leftovers, judged too small to chase: Glyden's feet are hidden under the table on Book
+   Two 3; on Book One 8 his hands now cover his glasses completely; on Book Four 6 Petals blows the
+   kiss but no longer holds Hudson's sleeve (asking for both forked her forearm, then gave her a third
+   hand). A browser can serve a stale copy of a replaced picture: reviewers must reload with a query
+   string or compare hashes.
 
 ## Tap-to-find pages
 
