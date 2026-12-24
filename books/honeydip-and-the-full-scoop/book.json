@@ -63,7 +63,7 @@
     {
       "id": "mom",
       "name": "Mom",
-      "sheet": "Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair piled up in a loose messy bun with a pencil stuck through it and loose curls around her face, round dark-rimmed glasses, dark brown eyes, a teal chunky cable-knit sweater, dark leggings and cream fluffy slippers, often with a roll of wrapping tape around one wrist like a bracelet. Warm, quick and a little tired. An adult, clearly taller than Hudson."
+      "sheet": "Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair in one long, thick, loose side braid that falls forward over her right shoulder and ends in a small teal hair tie, with loose curls around her face and a pencil tucked behind her ear (never a bun), round dark-rimmed glasses, dark brown eyes, a teal chunky cable-knit sweater, dark leggings and cream fluffy slippers, often with a roll of wrapping tape around one wrist like a bracelet. Warm, quick and a little tired. An adult, clearly taller than Hudson."
     },
     {
       "id": "dad",
@@ -127,7 +127,7 @@
     {
       "number": 3,
       "title": "It doesn't work that way",
-      "text": "\"How many?\" he asked her. \"How many till I'm\non the GOOD side for certain? I'm all out of time.\"\nThen gently, so gently, and shaking her head,\n\"It doesn't work that way,\" she finally said.\n\n\"Then how DOES it work?\" And the elf, who knew lots,\nwho knew twenty-four excellent elf hiding spots,\nfound she didn't know that. Santa's columns were two.\nAnd both hers were full. And she hadn't a clue.",
+      "text": "\"How many?\" he asked her. \"I'm all out of time!\nTo the GOOD side for certain, how far must I climb?\"\nThen gently, so gently, and shaking her head,\n\"It doesn't work that way,\" she finally said.\n\n\"Then how DOES it work?\" And the elf, who knew lots,\nwho knew twenty-four excellent elf hiding spots,\nfound she didn't know that. Santa's columns were two.\nAnd both hers were full. And she hadn't a clue.",
       "image": "images/03.webp",
       "textPosition": "bottom",
       "characters": [
@@ -172,7 +172,7 @@
     {
       "number": 5,
       "title": "The last hiding place",
-      "text": "On the morning of Christmas Eve, soft fell the snow,\nand they counted to ten for the last time. \"Let's go!\"\nNot the teapot, the mailbox, the piano, the bread.\n\"She has run out of places,\" said Glyden. He said\n\nit too soon. For up high, where a star ought to be,\non the tippy-top branch of the big Christmas tree,\nstood the elf, arms out wide, shining pink in the light.\n\"Found by four,\" Petals said. And they were. And she's right.",
+      "text": "On the morning of Christmas Eve, soft fell the snow,\nand they counted to ten for the last time. \"Let's go!\"\nNot the teapot, the mailbox, the piano, the bread.\n\"She has run out of places, I think,\" Glyden said.\n\nHe had spoken too soon. Where a star ought to be,\non the tippy-top branch of the big Christmas tree,\nstood the elf, arms out wide, shining pink in the light.\n\"Found by four,\" Petals said. And they were. And she's right.",
       "image": "images/05.webp",
       "textPosition": "bottom",
       "characters": [
@@ -222,7 +222,7 @@
           "definition": "the part of a shirt that covers your arm"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, at a big living-room window. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals stands at the very front beside Hudson, having just pulled him forward by his sleeve, and blows a kiss with one hand, her other arm loose at her side; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson and Petals stand side by side at the FRONT of the group, the two children nearest the window and the elf; Glyden and Sun stand just behind them. Petals does ONE thing with her hands: one hand at her lips blowing the kiss, the other arm at her side. (Asking for the kiss and a grip on Hudson's sleeve in one picture gave her a forked forearm, then a third hand.)",
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, at a big living-room window. Cozy evening, warm golden lamplight and glowing tree lights, dark blue snowy night at the window, Christmas Eve, snow falling. On the windowsill, ready to leave, tiny Honeydip sits on the back of Shiny the little reindeer with Sparkle the white baby fox on her lap and her pink notebook under her arm, turning to wave goodbye with one white swirly-gloved hand, smiling but misty-eyed. Facing her stand the four children in a row, each keeping one hand behind their back: Glyden and Sun wave; little Petals stands at the very front beside Hudson, having just pulled him forward by his sleeve, and blows a kiss with one hand, her other arm loose at her side; Hudson gives a small shy wave. A tiny pink heart-shaped sparkle floats through the air from Petals toward the elf. Behind the children stand Mom and Dad, close together, smiling at the elf: Mom rests one hand on Dad's arm, and Dad lifts his mug a little, like a goodbye toast. Scale: Honeydip, Sparkle and Shiny are TINY, toy-sized, far smaller than the children; Honeydip is only as tall as a milk carton, about as tall as a child's forearm is long. No child's hand or skin touches Honeydip anywhere in the picture. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (long light-brown side braid, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson and Petals stand side by side at the FRONT of the group, the two children nearest the window and the elf; Glyden and Sun stand just behind them. Petals does ONE thing with her hands: one hand at her lips blowing the kiss, the other arm at her side. (Asking for the kiss and a grip on Hudson's sleeve in one picture gave her a forked forearm, then a third hand.)",
       "effect": "starlight"
     },
     {
@@ -274,7 +274,7 @@
     {
       "number": 9,
       "title": "Both sides",
-      "text": "She opened her book. And she started to read.\n\"They shared every donut. They fought. They agreed.\nOne grabbed me. One fetched me a ladle. One said,\n'It was me.' One saved seats. One gave hers up instead.\n\nThey went to a neighbor's. They shoveled. They sat.\nThey grabbed, and they shouted. They glazed Shiny. That's that.\"\nShe went down the GOOD side. Then all down the BAD.\nThey were just the same length. It was all that she had.",
+      "text": "She opened her book. And she started to read.\n\"They shared every donut. They fought. They agreed.\nOne fetched me a ladle. 'It was me,' one boy said.\nOne saved seats. One gave her last donut instead.\n\nThey went to a neighbor's. They shoveled. They sat.\nThey grabbed, and they shouted. They glazed Shiny. That's that.\"\nShe went down the GOOD side. Then all down the BAD.\nThey were just the same length. It was all that she had.",
       "image": "images/09.webp",
       "textPosition": "bottom",
       "characters": [
@@ -298,7 +298,7 @@
     {
       "number": 10,
       "title": "Rip",
-      "text": "Then Honeydip did what no elf's ever done.\nShe took hold of the page. And she tore it. In one.\nRip! Right down the middle. A gasp filled the hall.\n\"There aren't two columns. There's one. That is all.\"\n\n\"Every donut has a hole in it. That's what makes it a donut.\nThey're BOTH, sir. They're kids. And I thought you should know it.\nThey fight, and they mend, and say sorry, and then\nthey save seats. That's the full scoop. I'd say it again.\"",
+      "text": "Then Honeydip did what no elf dares to do.\nShe took hold of the page, and she tore it in two.\nRip! Right down the middle. A gasp filled the hall.\n\"There aren't two columns. There's one. That is all.\"\n\n\"Every donut has a hole in it. That's what makes it a donut.\nThey're BOTH, sir. They're kids. And I thought you should know it.\nThey fight, and say sorry. They're one noisy group.\nThey mend. They save seats. And, sir, THAT'S the full scoop.\"",
       "image": "images/10.webp",
       "textPosition": "top",
       "characters": [
@@ -347,7 +347,7 @@
     {
       "number": 12,
       "title": "Christmas morning",
-      "text": "On Christmas morning, before the first light,\nbefore any ribbon or paper in sight,\nfour kids, in one quilt, at the top of the stair,\nwere not doing anything. All four were there.\n\nFor a minute, nobody ran for the tree.\nThere was Glyden, and Sun, and one small sleepy she,\nand Hudson. All squished. And you'd miss it, you know,\nif you blinked. It's a minute. It's quick. Then you go.",
+      "text": "On Christmas morning, before the first light,\nbefore any ribbon or paper in sight,\nfour kids, in one quilt, at the top of the stair,\nwere not doing anything. All four were there.\n\nFor a minute, nobody ran for the tree.\nThere was Petals, and Glyden, and Sun (that makes three),\nand Hudson. All squished. And you'd miss it, you know,\nif you blinked. It's a minute. It's quick. Then you go.",
       "image": "images/12.webp",
       "textPosition": "top",
       "characters": [
@@ -368,13 +368,13 @@
           "definition": "squeezed in close together"
         }
       ],
-      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of Christmas tree lights coming up from downstairs. In the foreground the four children sit squished together in one sleepy, happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. In the background, down the short upstairs hallway behind them, a bedroom door stands open and Mom and Dad stand in the doorway, small and quiet, watching the four children without a word: Mom has one hand pressed to her chest, and Dad holds a mug; they stay where they are. No presents visible yet. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson sits at the LEFT end of the row and both of his hands rest on the quilt on his own knees. Nobody's arm reaches behind or around the group: every visible hand is close to its owner's own body, and no hand rests on another child's shoulder. Each child has exactly two arms and two hands. Hudson wears matching forest-green pajamas printed with small gold stars, top and bottoms (not plaid, not a hoodie), the same pajamas as on the next page.",
+      "imagePrompt": "Inside a cozy family home (an ordinary house, NOT a castle, no stone walls): wooden floors, soft rugs, cream walls, a Christmas tree with warm fairy lights, snow outside the windows, the top of the wooden staircase in the dim blue light just before dawn, with a warm golden glow of Christmas tree lights coming up from downstairs. In the foreground the four children sit squished together in one sleepy, happy heap on the top step, shoulder to shoulder, wrapped in one shared quilt: Glyden leaning on Hudson, Sun yawning with his gap-toothed mouth, little Petals half asleep in Hudson's lap. The children wear cozy pajamas in their own colors instead of their usual clothes: Hudson forest green, Glyden blue (still wearing his round glasses), Sun sunny yellow, Petals lavender. In the background, down the short upstairs hallway behind them, a bedroom door stands open and Mom and Dad stand in the doorway, small and quiet, watching the four children without a word: Mom has one hand pressed to her chest, and Dad holds a mug; they stay where they are. No presents visible yet. No elf, no fox, no reindeer. Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom (long light-brown side braid, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each exactly once. Every person has exactly two arms and two hands. No other people. IMPORTANT: Hudson sits at the LEFT end of the row and both of his hands rest on the quilt on his own knees. Nobody's arm reaches behind or around the group: every visible hand is close to its owner's own body, and no hand rests on another child's shoulder. Each child has exactly two arms and two hands. Hudson wears matching forest-green pajamas printed with small gold stars, top and bottoms (not plaid, not a hoodie), the same pajamas as on the next page.",
       "effect": "starlight"
     },
     {
       "number": 13,
       "title": "Not for Hudson",
-      "text": "Then down! To the tree! There were boxes and bows!\nAnd Hudson checked tags. \"This is Sun's. And this goes\nto Glyden. And Petals, here's yours.\" He was quick.\nHe was helpful. He smiled. It's a very old trick.\n\nHe handed out seven. He handed out ten.\nHe straightened the pile, and then straightened again.\nHe was sure there'd be nothing. He knew what he knew.\nHe'd not checked round the tree. But guess who did. Guess who.",
+      "text": "Then down! To the tree! There were boxes and bows!\nAnd Hudson checked tags, right up close to his nose.\n\"That's Sun's. That is Glyden's. Here, Petals!\" He was quick.\nHe was helpful. He smiled. It's a very old trick.\n\nHe handed out seven. He handed out ten.\nHe straightened the pile, and then straightened again.\nHe was sure there'd be nothing. He knew what he knew.\nHe'd not checked round the tree. But guess who did. Guess who.",
       "image": "images/13.webp",
       "textPosition": "bottom",
       "characters": [
@@ -450,7 +450,7 @@
     {
       "number": 16,
       "title": "The thirteenth donut",
-      "text": "The thirteenth went next door, on a plate, through the snow,\nto a house with two chairs. And he came back in tow,\nMr. Bell, for his dinner. He brought his own chair.\n(They had chairs. Dad said nothing, and set it right there.)\n\nAnd far in the north, with a notebook, brand-new,\nwith no columns at all (Santa said that would do),\nsat an elf, drawing four little faces. And when\nshe was done, she wrote, \"Last of November. Again.\"",
+      "text": "The thirteenth went next door, on a plate, through the snow,\nto a house with two chairs. And he came back in tow,\nMr. Bell, for his dinner. He brought his own chair.\n(They had chairs. Dad said nothing, and set it right there.)\n\nAnd far in the north, with a notebook, brand-new,\nwith no columns at all (Santa said that would do),\nsat an elf, drawing faces, from four up to ten.\nAnd below she wrote, \"Last of November. Again.\"",
       "image": "images/16.webp",
       "textPosition": "top",
       "characters": [
@@ -481,5 +481,5 @@
     "Petals saves Hudson a seat and never keeps score. Grown-ups, who saved a seat for you?"
   ],
   "lookAndFind": "Find the sled built for one with four kids on it. Then look at Honeydip's new notebook: whose faces did she draw?",
-  "assetVersion": "honeydip4-3"
+  "assetVersion": "honeydip4-4"
 }

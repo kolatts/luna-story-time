@@ -46,8 +46,8 @@ not a bit any better than back at thing one.
      None),
 
     ("It doesn't work that way",
-     """"How many?" he asked her. "How many till I'm
-on the GOOD side for certain? I'm all out of time."
+     """"How many?" he asked her. "I'm all out of time!
+To the GOOD side for certain, how far must I climb?"
 Then gently, so gently, and shaking her head,
 "It doesn't work that way," she finally said.
 
@@ -89,9 +89,9 @@ Some nights he sat in it. Some nights he walked by.
      """On the morning of Christmas Eve, soft fell the snow,
 and they counted to ten for the last time. "Let's go!"
 Not the teapot, the mailbox, the piano, the bread.
-"She has run out of places," said Glyden. He said
+"She has run out of places, I think," Glyden said.
 
-it too soon. For up high, where a star ought to be,
+He had spoken too soon. Where a star ought to be,
 on the tippy-top branch of the big Christmas tree,
 stood the elf, arms out wide, shining pink in the light.
 "Found by four," Petals said. And they were. And she's right.
@@ -163,8 +163,8 @@ And Santa leaned down, and his eyes had a shine.
     ("Both sides",
      """She opened her book. And she started to read.
 "They shared every donut. They fought. They agreed.
-One grabbed me. One fetched me a ladle. One said,
-'It was me.' One saved seats. One gave hers up instead.
+One fetched me a ladle. 'It was me,' one boy said.
+One saved seats. One gave her last donut instead.
 
 They went to a neighbor's. They shoveled. They sat.
 They grabbed, and they shouted. They glazed Shiny. That's that."
@@ -181,15 +181,15 @@ They were just the same length. It was all that she had.
      None),
 
     ("Rip",
-     """Then Honeydip did what no elf's ever done.
-She took hold of the page. And she tore it. In one.
+     """Then Honeydip did what no elf dares to do.
+She took hold of the page, and she tore it in two.
 Rip! Right down the middle. A gasp filled the hall.
 "There aren't two columns. There's one. That is all."
 
 "Every donut has a hole in it. That's what makes it a donut.
 They're BOTH, sir. They're kids. And I thought you should know it.
-They fight, and they mend, and say sorry, and then
-they save seats. That's the full scoop. I'd say it again."
+They fight, and say sorry. They're one noisy group.
+They mend. They save seats. And, sir, THAT'S the full scoop."
 """,
      'top', ['honeydip', 'santa'],
      [('gasp', 'a quick, loud breath in, when you are surprised'), ('tore', 'pulled paper apart into pieces')],
@@ -228,7 +228,7 @@ four kids, in one quilt, at the top of the stair,
 were not doing anything. All four were there.
 
 For a minute, nobody ran for the tree.
-There was Glyden, and Sun, and one small sleepy she,
+There was Petals, and Glyden, and Sun (that makes three),
 and Hudson. All squished. And you'd miss it, you know,
 if you blinked. It's a minute. It's quick. Then you go.
 """,
@@ -239,8 +239,8 @@ if you blinked. It's a minute. It's quick. Then you go.
 
     ("Not for Hudson",
      """Then down! To the tree! There were boxes and bows!
-And Hudson checked tags. "This is Sun's. And this goes
-to Glyden. And Petals, here's yours." He was quick.
+And Hudson checked tags, right up close to his nose.
+"That's Sun's. That is Glyden's. Here, Petals!" He was quick.
 He was helpful. He smiled. It's a very old trick.
 
 He handed out seven. He handed out ten.
@@ -307,8 +307,8 @@ Mr. Bell, for his dinner. He brought his own chair.
 
 And far in the north, with a notebook, brand-new,
 with no columns at all (Santa said that would do),
-sat an elf, drawing four little faces. And when
-she was done, she wrote, "Last of November. Again."
+sat an elf, drawing faces, from four up to ten.
+And below she wrote, "Last of November. Again."
 """,
      'top', TRIO,
      [('plate', 'a flat dish you put food on'), ('faces', 'the fronts of heads, with eyes, a nose and a mouth')],

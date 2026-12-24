@@ -45,8 +45,9 @@ SHEETS = {
     'santa': ("Santa: a big, warm, jolly grandfatherly man with rosy cheeks, twinkling kind eyes, a huge fluffy white "
               "beard, small round gold-rimmed glasses low on his nose, bare hands with no gloves, a red suit with white fur trim, a wide black belt and black boots. Gentle and laughing, never "
               "stern."),
-    'mom': ("Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair piled up in a loose messy "
-            "bun with a pencil stuck through it and loose curls around her face, round dark-rimmed glasses, dark brown "
+    'mom': ("Mom: the children's mother, mid-thirties, warm brown skin, LIGHT-BROWN curly hair in one long, thick, "
+            "loose side braid that falls forward over her right shoulder and ends in a small teal hair tie, with loose curls "
+            "around her face and a pencil tucked behind her ear (never a bun), round dark-rimmed glasses, dark brown "
             "eyes, a teal chunky cable-knit sweater, dark leggings and cream fluffy slippers, often with a roll of "
             "wrapping tape around one wrist like a bracelet. Warm, quick and a little tired. An adult, clearly taller "
             "than Hudson."),
@@ -76,7 +77,7 @@ FOUR = ("Count them: exactly four children (tall Hudson in green, Glyden in blue
         "other people")
 FAMILY = ("Count them: exactly four children (tall Hudson in green, Glyden in blue with round glasses, gap-toothed "
           "Sun in yellow, little Petals in lavender with one braid), each exactly once, and exactly two adults, Mom "
-          "(light-brown bun, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each "
+          "(long light-brown side braid, round glasses, teal sweater) and Dad (bald, dark beard, rust-orange hoodie), each "
           "exactly once. Every person has exactly two arms and two hands. No other people")
 ANATOMY = ("Natural, correct anatomy: every person has exactly two arms and two hands, each arm clearly joined to "
            "its own shoulder, five fingers on each hand, no floating or extra hands")
@@ -100,7 +101,7 @@ REF_PREAMBLE_PARENTS = (
     "they are ONLY character design guides. The FIRST shows, left to right, the four children Hudson (tallest, green "
     "hoodie), Glyden (blue sweater, round glasses), Sun (yellow sweater, gap-toothed) and Petals (lavender dress, "
     "braid), and on the table Sparkle the white baby arctic fox, Honeydip the tiny pink elf, and Shiny the little "
-    "reindeer. The SECOND shows the children's parents: Mom (light-brown messy bun with a pencil in it, round "
+    "reindeer. The SECOND shows the children's parents: Mom (long light-brown side braid over one shoulder, pencil behind her ear, round "
     "glasses, teal sweater) and Dad (bald, short dark beard, gap-toothed grin, rust-orange hoodie). Match those "
     "character designs exactly, but do NOT copy the references' rooms, composition or poses, and draw ONLY the "
     "characters the scene names. Scene: ")
