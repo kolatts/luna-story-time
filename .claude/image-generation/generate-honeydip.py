@@ -23,7 +23,7 @@ if '--suffix' in args:
     args = args[:args.index('--suffix')]
 root = Path('.claude/image-generation')
 REFERENCE = root / '261128-honeydip-family-reference-v2' / 'honeydip-family-reference-v2.png'
-PARENTS_REFERENCE = root / '261129-honeydip-parents-reference' / 'honeydip-parents-reference.png'
+PARENTS_REFERENCE = root / '261224-honeydip-parents-reference-v2' / 'honeydip-parents-reference-v2.png'
 names = args[0].split(',') if args else ['cover'] + [f'spread-{i:02d}' for i in range(1, 17)]
 
 

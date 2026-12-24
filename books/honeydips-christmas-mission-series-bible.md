@@ -230,6 +230,8 @@ Any of these can be changed; the cost is a text edit plus regenerating that page
 
 ### Changes after publication (2026-11-29 and 30, Sunny's requests)
 
+- **Mom wears a long side braid, not a bun.** Sunny chose it from two concepts after the parents joined.
+  All eight of her pages and the parents reference were redone; only her hair changed.
 - **Mom and Dad joined the books.** Sunny chose their looks from five concepts: Mom from concept B
   with light-brown hair, Dad from concept E. Where they appear: Book One 3 (Dad at the stove), 4
   (Dad's spoon), 9 (Mom wrapping), 16 (both in the doorway); Book Two 13 (the last donut goes up to
@@ -254,6 +256,14 @@ Any of these can be changed; the cost is a text edit plus regenerating that page
   and a send-off that no longer said how the elf got into her basket (the kids ask, the parents
   hand things over, and Glyden's mitts do the lifting). Any line that puts a parent near the hiding
   game is a risk: read it as a suspicious six-year-old would.
+- **No line may end mid-phrase to reach a rhyme (2026-12-24).** The narrator pauses at every line break,
+  so "said Glyden. He said / it too soon" and "One said, / 'It was me'" sounded broken. Book Four 3, 5, 9,
+  10, 13 and 16 were rewritten so each line ends where a reader would breathe. Never end a line on
+  "He said", "and then", "and when", "this goes" or "till I'm". Also fixed: the page tears "in two"
+  (Book Four 10), and Petals is named instead of "one small sleepy she" (Book Four 12).
+- **Both of Honeydip's boots curl (2026-12-24).** Every visible boot has a pointed toe curling up into a
+  spiral, including when she is grey. Three pages had one plain toe (Book Four 7, Book Three 7 and 10).
+  Loose socks lie flat: one on Book Four 2 stood up as if a foot were in it.
 - **Anatomy pass.** Sunny spotted an arm "in a weird spot" on the Book Four cover and asked for
   every picture to be checked for bad anatomy. See art invariant 17.
 
@@ -278,11 +288,12 @@ Sparkle and Shiny from concept A. The combined image is the series reference,
 - **Petals, almost 4:** smallest, one side braid with a lavender bow, flower clip, lavender dress.
   Never pink.
 - **Mr. Bell:** white beard, gold-rimmed glasses, mustard cardigan. **Santa:** classic, kind, never stern.
-- **Mom:** mid-thirties, LIGHT-BROWN curly hair in a messy bun with a pencil through it, round
-  glasses, teal chunky sweater, dark leggings, cream slippers, a roll of tape on her wrist.
+- **Mom:** mid-thirties, LIGHT-BROWN curly hair in one long, thick, loose side braid that falls forward
+  over her right shoulder (the left side of the picture when she faces us) and ends in a small teal
+  hair tie, loose curls round her face, a pencil behind her ear, never a bun; round glasses, teal chunky sweater, dark leggings, cream slippers, a roll of tape on her wrist.
 - **Dad:** late thirties, shaved bald head, short dark beard, gap-toothed grin like Sun's, rust-orange
   hoodie, jeans, brown slippers, usually a mug of coffee. Their reference image is
-  `.claude/image-generation/261129-honeydip-parents-reference/honeydip-parents-reference.png`.
+  `.claude/image-generation/261224-honeydip-parents-reference-v2/honeydip-parents-reference-v2.png`.
   A tracked copy is `books/honeydip-parents-reference.webp` (the PNG folder is gitignored).
 
 ## Art invariants (check every image as a SET)
